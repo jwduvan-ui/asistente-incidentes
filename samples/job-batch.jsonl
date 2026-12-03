@@ -1,0 +1,1390 @@
+{"ts":"2026-11-26T01:30:00Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":111}
+{"ts":"2026-11-26T01:30:08Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:30:14Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:30:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:30:18Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":118}
+{"ts":"2026-11-26T01:30:20Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:30:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T01:30:27Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T01:30:33Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:30:34Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T01:30:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":118}
+{"ts":"2026-11-26T01:30:41Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T01:30:50Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T01:30:54Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:30:57Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":51}
+{"ts":"2026-11-26T01:31:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:31:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T01:31:10Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:31:12Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":114}
+{"ts":"2026-11-26T01:31:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":51}
+{"ts":"2026-11-26T01:31:16Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:31:20Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:31:34Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T01:31:35Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T01:31:37Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:31:41Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:31:46Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T01:31:50Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T01:31:52Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":100}
+{"ts":"2026-11-26T01:31:53Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:32:07Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T01:32:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T01:32:10Z","service":"orders-db","level":"INFO","msg":"query ok rows=35 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:32:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T01:32:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T01:32:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T01:32:27Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:32:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":97}
+{"ts":"2026-11-26T01:32:30Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:32:38Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":94}
+{"ts":"2026-11-26T01:32:40Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T01:32:40Z","service":"orders-db","level":"INFO","msg":"query ok rows=15 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:32:47Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:32:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":96}
+{"ts":"2026-11-26T01:32:55Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":53}
+{"ts":"2026-11-26T01:33:02Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":120}
+{"ts":"2026-11-26T01:33:06Z","service":"api-gateway","level":"WARN","msg":"card declined for order 0751996e","status":402,"latency_ms":88}
+{"ts":"2026-11-26T01:33:08Z","service":"orders-db","level":"INFO","msg":"query ok rows=29 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:33:14Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T01:33:18Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:33:21Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":110}
+{"ts":"2026-11-26T01:33:24Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":122}
+{"ts":"2026-11-26T01:33:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":66}
+{"ts":"2026-11-26T01:33:39Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":66}
+{"ts":"2026-11-26T01:33:39Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:33:45Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":92}
+{"ts":"2026-11-26T01:33:47Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T01:33:51Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:33:51Z","service":"api-gateway","level":"WARN","msg":"card declined for order 825a7667","status":402,"latency_ms":53}
+{"ts":"2026-11-26T01:33:52Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:34:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:34:01Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":109}
+{"ts":"2026-11-26T01:34:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:34:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T01:34:19Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":57}
+{"ts":"2026-11-26T01:34:20Z","service":"orders-db","level":"INFO","msg":"query ok rows=9 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:34:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T01:34:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":121}
+{"ts":"2026-11-26T01:34:30Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T01:34:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T01:34:41Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:34:42Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:34:51Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":114}
+{"ts":"2026-11-26T01:34:52Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T01:34:58Z","service":"orders-db","level":"INFO","msg":"query ok rows=26 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:35:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:35:08Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:35:11Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:35:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":50}
+{"ts":"2026-11-26T01:35:20Z","service":"orders-db","level":"INFO","msg":"query ok rows=21 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:35:23Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:35:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":53}
+{"ts":"2026-11-26T01:35:28Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:35:33Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:35:33Z","service":"orders-db","level":"INFO","msg":"query ok rows=3 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:35:39Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":94}
+{"ts":"2026-11-26T01:35:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:35:52Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":105}
+{"ts":"2026-11-26T01:35:54Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:35:58Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T01:36:03Z","service":"orders-db","level":"INFO","msg":"query ok rows=2 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:36:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":98}
+{"ts":"2026-11-26T01:36:08Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:36:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T01:36:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:36:22Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T01:36:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":114}
+{"ts":"2026-11-26T01:36:28Z","service":"orders-db","level":"INFO","msg":"query ok rows=2 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:36:33Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T01:36:38Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":112}
+{"ts":"2026-11-26T01:36:42Z","service":"orders-db","level":"INFO","msg":"query ok rows=5 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:36:46Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:36:48Z","service":"orders-db","level":"INFO","msg":"query ok rows=1 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:36:49Z","service":"orders-service","level":"WARN","msg":"card declined for order eb0d2b8e","status":402,"latency_ms":106}
+{"ts":"2026-11-26T01:36:54Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:37:03Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":51}
+{"ts":"2026-11-26T01:37:03Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:37:06Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":121}
+{"ts":"2026-11-26T01:37:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T01:37:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T01:37:25Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:37:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T01:37:35Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":102}
+{"ts":"2026-11-26T01:37:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T01:37:40Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:37:41Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:37:43Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T01:37:45Z","service":"orders-db","level":"INFO","msg":"query ok rows=5 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:37:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":94}
+{"ts":"2026-11-26T01:37:56Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T01:38:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=12 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:38:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T01:38:07Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":86}
+{"ts":"2026-11-26T01:38:14Z","service":"api-gateway","level":"WARN","msg":"card declined for order 5144b61f","status":402,"latency_ms":86}
+{"ts":"2026-11-26T01:38:17Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:38:26Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":49}
+{"ts":"2026-11-26T01:38:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:38:27Z","service":"orders-db","level":"INFO","msg":"query ok rows=27 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:38:31Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T01:38:43Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:38:47Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":101}
+{"ts":"2026-11-26T01:38:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T01:38:50Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:38:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":99}
+{"ts":"2026-11-26T01:38:58Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T01:39:01Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T01:39:07Z","service":"orders-db","level":"INFO","msg":"query ok rows=26 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:39:11Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:39:14Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":114}
+{"ts":"2026-11-26T01:39:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T01:39:17Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:39:28Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:39:31Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:39:31Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T01:39:34Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":123}
+{"ts":"2026-11-26T01:39:42Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:39:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T01:39:45Z","service":"orders-db","level":"INFO","msg":"query ok rows=3 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:39:54Z","service":"api-gateway","level":"WARN","msg":"card declined for order f1fc8d51","status":402,"latency_ms":89}
+{"ts":"2026-11-26T01:39:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T01:40:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T01:40:07Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:40:11Z","service":"orders-db","level":"INFO","msg":"query ok rows=14 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:40:16Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:40:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T01:40:22Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:40:22Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":115}
+{"ts":"2026-11-26T01:40:32Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:40:34Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:40:39Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T01:40:43Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:40:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:40:45Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:40:50Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T01:40:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":110}
+{"ts":"2026-11-26T01:41:03Z","service":"orders-db","level":"INFO","msg":"query ok rows=16 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:41:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T01:41:10Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:41:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T01:41:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T01:41:22Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":94}
+{"ts":"2026-11-26T01:41:28Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:41:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":97}
+{"ts":"2026-11-26T01:41:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T01:41:36Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:41:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":86}
+{"ts":"2026-11-26T01:41:45Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":92}
+{"ts":"2026-11-26T01:41:48Z","service":"orders-db","level":"INFO","msg":"query ok rows=2 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:41:53Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T01:41:57Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":104}
+{"ts":"2026-11-26T01:42:01Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T01:42:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":59}
+{"ts":"2026-11-26T01:42:07Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:42:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":49}
+{"ts":"2026-11-26T01:42:14Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:42:18Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:42:23Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:42:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T01:42:32Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:42:39Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":105}
+{"ts":"2026-11-26T01:42:42Z","service":"orders-db","level":"INFO","msg":"query ok rows=20 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:42:48Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:42:48Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T01:42:53Z","service":"orders-db","level":"INFO","msg":"query ok rows=14 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:42:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:43:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":116}
+{"ts":"2026-11-26T01:43:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T01:43:08Z","service":"orders-db","level":"INFO","msg":"query ok rows=1 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:43:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T01:43:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":53}
+{"ts":"2026-11-26T01:43:23Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T01:43:26Z","service":"orders-db","level":"INFO","msg":"query ok rows=1 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:43:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":120}
+{"ts":"2026-11-26T01:43:37Z","service":"orders-db","level":"INFO","msg":"query ok rows=1 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:43:38Z","service":"api-gateway","level":"WARN","msg":"card declined for order ce6dbf52","status":402,"latency_ms":59}
+{"ts":"2026-11-26T01:43:44Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":97}
+{"ts":"2026-11-26T01:43:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":61}
+{"ts":"2026-11-26T01:43:53Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:43:57Z","service":"orders-db","level":"INFO","msg":"query ok rows=24 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:43:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":116}
+{"ts":"2026-11-26T01:44:01Z","service":"orders-db","level":"INFO","msg":"query ok rows=5 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:44:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:44:06Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T01:44:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:44:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":96}
+{"ts":"2026-11-26T01:44:20Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:44:24Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:44:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":111}
+{"ts":"2026-11-26T01:44:33Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:44:34Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":61}
+{"ts":"2026-11-26T01:44:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T01:44:47Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:44:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T01:44:50Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":105}
+{"ts":"2026-11-26T01:44:53Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T01:45:01Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:45:06Z","service":"orders-service","level":"WARN","msg":"card declined for order a1ef6a86","status":402,"latency_ms":94}
+{"ts":"2026-11-26T01:45:10Z","service":"orders-db","level":"INFO","msg":"query ok rows=21 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:45:16Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T01:45:21Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":95}
+{"ts":"2026-11-26T01:45:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:45:29Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:45:32Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":117}
+{"ts":"2026-11-26T01:45:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:45:38Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":95}
+{"ts":"2026-11-26T01:45:44Z","service":"orders-db","level":"INFO","msg":"query ok rows=13 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:45:47Z","service":"api-gateway","level":"WARN","msg":"card declined for order c0bafff8","status":402,"latency_ms":54}
+{"ts":"2026-11-26T01:45:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:45:53Z","service":"orders-db","level":"INFO","msg":"query ok rows=10 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:45:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:46:00Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:46:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=7 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:46:06Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":114}
+{"ts":"2026-11-26T01:46:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T01:46:15Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":115}
+{"ts":"2026-11-26T01:46:28Z","service":"orders-db","level":"INFO","msg":"query ok rows=24 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:46:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T01:46:30Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:46:31Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:46:34Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:46:46Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":96}
+{"ts":"2026-11-26T01:46:48Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T01:46:55Z","service":"orders-db","level":"INFO","msg":"query ok rows=4 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:46:55Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T01:46:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":101}
+{"ts":"2026-11-26T01:47:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=24 duration=8ms","latency_ms":8}
+{"ts":"2026-11-26T01:47:01Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T01:47:08Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T01:47:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:47:13Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T01:47:16Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:47:26Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:47:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T01:47:34Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T01:47:34Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T01:47:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":66}
+{"ts":"2026-11-26T01:47:43Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T01:47:53Z","service":"orders-db","level":"INFO","msg":"query ok rows=12 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:47:53Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T01:47:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":95}
+{"ts":"2026-11-26T01:48:03Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T01:48:06Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:48:09Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T01:48:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T01:48:17Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:48:18Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T01:48:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:48:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:48:36Z","service":"orders-db","level":"INFO","msg":"query ok rows=5 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:48:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:48:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":106}
+{"ts":"2026-11-26T01:48:45Z","service":"orders-db","level":"INFO","msg":"query ok rows=22 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:48:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T01:48:50Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T01:48:54Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":91}
+{"ts":"2026-11-26T01:49:03Z","service":"orders-db","level":"INFO","msg":"query ok rows=4 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:49:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:49:11Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:49:16Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T01:49:20Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:49:26Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":117}
+{"ts":"2026-11-26T01:49:28Z","service":"orders-db","level":"INFO","msg":"query ok rows=18 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:49:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T01:49:38Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T01:49:41Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T01:49:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":61}
+{"ts":"2026-11-26T01:49:43Z","service":"orders-db","level":"INFO","msg":"query ok rows=30 duration=16ms","latency_ms":16}
+{"ts":"2026-11-26T01:49:48Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":119}
+{"ts":"2026-11-26T01:49:54Z","service":"orders-db","level":"INFO","msg":"query ok rows=27 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:49:58Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":57}
+{"ts":"2026-11-26T01:50:03Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:50:03Z","service":"orders-db","level":"INFO","msg":"query ok rows=7 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:50:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T01:50:18Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:50:22Z","service":"orders-db","level":"INFO","msg":"query ok rows=15 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:50:23Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":112}
+{"ts":"2026-11-26T01:50:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T01:50:33Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":120}
+{"ts":"2026-11-26T01:50:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:50:40Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:50:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":50}
+{"ts":"2026-11-26T01:50:44Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":91}
+{"ts":"2026-11-26T01:50:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":59}
+{"ts":"2026-11-26T01:50:54Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:50:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":116}
+{"ts":"2026-11-26T01:51:00Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:51:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T01:51:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:51:14Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:51:15Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":86}
+{"ts":"2026-11-26T01:51:20Z","service":"orders-db","level":"INFO","msg":"query ok rows=13 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:51:20Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T01:51:30Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T01:51:34Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:51:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":105}
+{"ts":"2026-11-26T01:51:42Z","service":"orders-db","level":"INFO","msg":"query ok rows=16 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:51:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T01:51:46Z","service":"orders-db","level":"INFO","msg":"query ok rows=35 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:51:57Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T01:51:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":100}
+{"ts":"2026-11-26T01:52:01Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:52:02Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T01:52:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T01:52:10Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T01:52:18Z","service":"orders-db","level":"INFO","msg":"query ok rows=23 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:52:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":123}
+{"ts":"2026-11-26T01:52:23Z","service":"api-gateway","level":"WARN","msg":"card declined for order b581891b","status":402,"latency_ms":55}
+{"ts":"2026-11-26T01:52:31Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":112}
+{"ts":"2026-11-26T01:52:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":62}
+{"ts":"2026-11-26T01:52:35Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:52:41Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T01:52:46Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:52:48Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T01:52:54Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":62}
+{"ts":"2026-11-26T01:52:55Z","service":"orders-db","level":"INFO","msg":"query ok rows=15 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:53:00Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T01:53:01Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:53:09Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T01:53:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T01:53:15Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":109}
+{"ts":"2026-11-26T01:53:21Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:53:27Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T01:53:30Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T01:53:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:53:32Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:53:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T01:53:46Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":110}
+{"ts":"2026-11-26T01:53:50Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":117}
+{"ts":"2026-11-26T01:53:53Z","service":"orders-db","level":"INFO","msg":"query ok rows=23 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:53:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T01:54:05Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":121}
+{"ts":"2026-11-26T01:54:05Z","service":"api-gateway","level":"WARN","msg":"card declined for order ff2ea9c3","status":402,"latency_ms":64}
+{"ts":"2026-11-26T01:54:08Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:54:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T01:54:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:54:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":92}
+{"ts":"2026-11-26T01:54:26Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:54:28Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:54:33Z","service":"orders-db","level":"INFO","msg":"query ok rows=14 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:54:37Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T01:54:39Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":95}
+{"ts":"2026-11-26T01:54:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T01:54:52Z","service":"orders-db","level":"INFO","msg":"query ok rows=13 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:54:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":110}
+{"ts":"2026-11-26T01:54:55Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T01:55:03Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T01:55:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T01:55:09Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:55:12Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T01:55:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T01:55:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":100}
+{"ts":"2026-11-26T01:55:29Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:55:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":66}
+{"ts":"2026-11-26T01:55:31Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:55:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:55:37Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:55:45Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T01:55:53Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:55:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T01:55:55Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T01:56:00Z","service":"api-gateway","level":"WARN","msg":"card declined for order 4ec86771","status":402,"latency_ms":53}
+{"ts":"2026-11-26T01:56:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T01:56:12Z","service":"orders-db","level":"INFO","msg":"query ok rows=9 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:56:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:56:22Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:56:22Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T01:56:23Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":99}
+{"ts":"2026-11-26T01:56:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":111}
+{"ts":"2026-11-26T01:56:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T01:56:39Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":105}
+{"ts":"2026-11-26T01:56:41Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T01:56:43Z","service":"orders-db","level":"INFO","msg":"query ok rows=10 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:56:49Z","service":"orders-service","level":"WARN","msg":"card declined for order 15e699c5","status":402,"latency_ms":71}
+{"ts":"2026-11-26T01:56:52Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:56:59Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:57:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":116}
+{"ts":"2026-11-26T01:57:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=35 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:57:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:57:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:57:16Z","service":"orders-db","level":"INFO","msg":"query ok rows=13 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:57:23Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T01:57:26Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":61}
+{"ts":"2026-11-26T01:57:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":107}
+{"ts":"2026-11-26T01:57:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":58}
+{"ts":"2026-11-26T01:57:36Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:57:40Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:57:42Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T01:57:52Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T01:57:56Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:57:56Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T01:58:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T01:58:08Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":116}
+{"ts":"2026-11-26T01:58:10Z","service":"orders-db","level":"INFO","msg":"query ok rows=27 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T01:58:14Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":92}
+{"ts":"2026-11-26T01:58:18Z","service":"orders-db","level":"INFO","msg":"query ok rows=22 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T01:58:18Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T01:58:26Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T01:58:30Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:58:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":113}
+{"ts":"2026-11-26T01:58:34Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:58:38Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T01:58:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T01:58:45Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:58:52Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T01:58:55Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:59:00Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T01:59:09Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T01:59:10Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":50}
+{"ts":"2026-11-26T01:59:11Z","service":"orders-db","level":"INFO","msg":"query ok rows=7 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:59:19Z","service":"orders-db","level":"INFO","msg":"query ok rows=18 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T01:59:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T01:59:23Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T01:59:32Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T01:59:33Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T01:59:35Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":122}
+{"ts":"2026-11-26T01:59:40Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":116}
+{"ts":"2026-11-26T01:59:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":55}
+{"ts":"2026-11-26T01:59:49Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":123}
+{"ts":"2026-11-26T01:59:51Z","service":"orders-db","level":"INFO","msg":"query ok rows=35 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T01:59:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:00:00Z","kind":"change","service":"billing-batch","type":"job","msg":"Inicio del job billing-reconciliation"}
+{"ts":"2026-11-26T02:00:00Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T02:00:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":59}
+{"ts":"2026-11-26T02:00:10Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:00:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T02:00:17Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":95}
+{"ts":"2026-11-26T02:00:22Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:00:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T02:00:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:00:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 1/38"}
+{"ts":"2026-11-26T02:00:31Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T02:00:35Z","service":"orders-db","level":"INFO","msg":"query ok rows=2 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:00:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T02:00:44Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T02:00:47Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:00:52Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:00:59Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":119}
+{"ts":"2026-11-26T02:01:02Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T02:01:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=7 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:01:07Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":113}
+{"ts":"2026-11-26T02:01:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:01:15Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T02:01:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:01:27Z","service":"orders-db","level":"INFO","msg":"query ok rows=5 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:01:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":106}
+{"ts":"2026-11-26T02:01:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 2/38"}
+{"ts":"2026-11-26T02:01:31Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":61}
+{"ts":"2026-11-26T02:01:40Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T02:01:41Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:01:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T02:01:51Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:01:54Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T02:01:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T02:02:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T02:02:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:02:10Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":58}
+{"ts":"2026-11-26T02:02:10Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":101}
+{"ts":"2026-11-26T02:02:18Z","service":"orders-db","level":"INFO","msg":"query ok rows=16 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:02:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T02:02:27Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T02:02:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 3/38"}
+{"ts":"2026-11-26T02:02:33Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T02:02:37Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T02:02:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":66}
+{"ts":"2026-11-26T02:02:44Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:02:47Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":70}
+{"ts":"2026-11-26T02:02:48Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:02:50Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:02:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:03:03Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T02:03:06Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=26ms","latency_ms":26}
+{"ts":"2026-11-26T02:03:09Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":112}
+{"ts":"2026-11-26T02:03:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T02:03:21Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T02:03:22Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":66}
+{"ts":"2026-11-26T02:03:27Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3884}
+{"ts":"2026-11-26T02:03:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 4/38"}
+{"ts":"2026-11-26T02:03:34Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":116}
+{"ts":"2026-11-26T02:03:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:03:39Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4406}
+{"ts":"2026-11-26T02:03:46Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T02:03:48Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T02:03:50Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":118}
+{"ts":"2026-11-26T02:03:54Z","service":"api-gateway","level":"WARN","msg":"card declined for order 49048349","status":402,"latency_ms":51}
+{"ts":"2026-11-26T02:03:57Z","service":"orders-db","level":"INFO","msg":"query ok rows=24 duration=21ms","latency_ms":21}
+{"ts":"2026-11-26T02:04:02Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4111}
+{"ts":"2026-11-26T02:04:05Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":193}
+{"ts":"2026-11-26T02:04:09Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T02:04:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":61}
+{"ts":"2026-11-26T02:04:15Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=21ms","latency_ms":21}
+{"ts":"2026-11-26T02:04:21Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":113}
+{"ts":"2026-11-26T02:04:28Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T02:04:28Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":195}
+{"ts":"2026-11-26T02:04:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 5/38"}
+{"ts":"2026-11-26T02:04:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=23 duration=28ms","latency_ms":28}
+{"ts":"2026-11-26T02:04:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":62}
+{"ts":"2026-11-26T02:04:46Z","service":"orders-db","level":"INFO","msg":"query ok rows=15 duration=20ms","latency_ms":20}
+{"ts":"2026-11-26T02:04:47Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":178}
+{"ts":"2026-11-26T02:04:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":51}
+{"ts":"2026-11-26T02:04:58Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":49}
+{"ts":"2026-11-26T02:04:59Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":121}
+{"ts":"2026-11-26T02:05:01Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":108}
+{"ts":"2026-11-26T02:05:04Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3855}
+{"ts":"2026-11-26T02:05:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":184}
+{"ts":"2026-11-26T02:05:13Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":286}
+{"ts":"2026-11-26T02:05:19Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":151}
+{"ts":"2026-11-26T02:05:20Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4142}
+{"ts":"2026-11-26T02:05:22Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":133}
+{"ts":"2026-11-26T02:05:27Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4916,"status":500}
+{"ts":"2026-11-26T02:05:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 6/38"}
+{"ts":"2026-11-26T02:05:37Z","service":"orders-db","level":"INFO","msg":"query ok rows=24 duration=41ms","latency_ms":41}
+{"ts":"2026-11-26T02:05:39Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":120}
+{"ts":"2026-11-26T02:05:42Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4806,"status":500}
+{"ts":"2026-11-26T02:05:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":141}
+{"ts":"2026-11-26T02:05:52Z","service":"orders-db","level":"INFO","msg":"query ok rows=26 duration=44ms","latency_ms":44}
+{"ts":"2026-11-26T02:05:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":245}
+{"ts":"2026-11-26T02:05:56Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":107}
+{"ts":"2026-11-26T02:06:02Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4975,"status":500}
+{"ts":"2026-11-26T02:06:02Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":171}
+{"ts":"2026-11-26T02:06:12Z","service":"orders-db","level":"INFO","msg":"query ok rows=4 duration=30ms","latency_ms":30}
+{"ts":"2026-11-26T02:06:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":209}
+{"ts":"2026-11-26T02:06:21Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5487,"status":500}
+{"ts":"2026-11-26T02:06:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":138}
+{"ts":"2026-11-26T02:06:27Z","service":"orders-db","level":"INFO","msg":"query ok rows=29 duration=42ms","latency_ms":42}
+{"ts":"2026-11-26T02:06:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 7/38"}
+{"ts":"2026-11-26T02:06:31Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5270,"status":500}
+{"ts":"2026-11-26T02:06:33Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4572,"status":504}
+{"ts":"2026-11-26T02:06:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":205}
+{"ts":"2026-11-26T02:06:42Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=46ms","latency_ms":46}
+{"ts":"2026-11-26T02:06:45Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5001,"status":500}
+{"ts":"2026-11-26T02:06:54Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":363}
+{"ts":"2026-11-26T02:06:58Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4305}
+{"ts":"2026-11-26T02:06:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":134}
+{"ts":"2026-11-26T02:07:02Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4142}
+{"ts":"2026-11-26T02:07:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":246}
+{"ts":"2026-11-26T02:07:08Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5208,"status":500}
+{"ts":"2026-11-26T02:07:16Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4632,"status":500}
+{"ts":"2026-11-26T02:07:17Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4597,"status":504}
+{"ts":"2026-11-26T02:07:23Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=44ms","latency_ms":44}
+{"ts":"2026-11-26T02:07:27Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5322,"status":504}
+{"ts":"2026-11-26T02:07:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 8/38"}
+{"ts":"2026-11-26T02:07:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":359}
+{"ts":"2026-11-26T02:07:31Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4216}
+{"ts":"2026-11-26T02:07:38Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5097,"status":504}
+{"ts":"2026-11-26T02:07:40Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4597,"status":500}
+{"ts":"2026-11-26T02:07:44Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5139,"status":504}
+{"ts":"2026-11-26T02:07:48Z","service":"orders-db","level":"INFO","msg":"query ok rows=1 duration=29ms","latency_ms":29}
+{"ts":"2026-11-26T02:07:51Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":316}
+{"ts":"2026-11-26T02:07:57Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4919,"status":504}
+{"ts":"2026-11-26T02:08:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":272}
+{"ts":"2026-11-26T02:08:05Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4026}
+{"ts":"2026-11-26T02:08:06Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5435,"status":500}
+{"ts":"2026-11-26T02:08:16Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":226}
+{"ts":"2026-11-26T02:08:16Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4863,"status":500}
+{"ts":"2026-11-26T02:08:28Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4758,"status":504}
+{"ts":"2026-11-26T02:08:28Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4070}
+{"ts":"2026-11-26T02:08:28Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4737,"status":500}
+{"ts":"2026-11-26T02:08:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 9/38"}
+{"ts":"2026-11-26T02:08:37Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4400}
+{"ts":"2026-11-26T02:08:39Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4668,"status":504}
+{"ts":"2026-11-26T02:08:40Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":193}
+{"ts":"2026-11-26T02:08:43Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5331,"status":500}
+{"ts":"2026-11-26T02:08:52Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4927,"status":504}
+{"ts":"2026-11-26T02:08:56Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":259}
+{"ts":"2026-11-26T02:08:57Z","service":"orders-db","level":"INFO","msg":"query ok rows=29 duration=35ms","latency_ms":35}
+{"ts":"2026-11-26T02:09:02Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5229,"status":500}
+{"ts":"2026-11-26T02:09:06Z","service":"api-gateway","level":"WARN","msg":"card declined for order 48652e9e","status":402,"latency_ms":199}
+{"ts":"2026-11-26T02:09:11Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4521}
+{"ts":"2026-11-26T02:09:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":253}
+{"ts":"2026-11-26T02:09:20Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4542,"status":500}
+{"ts":"2026-11-26T02:09:23Z","service":"api-gateway","level":"WARN","msg":"card declined for order eb60e8e7","status":402,"latency_ms":263}
+{"ts":"2026-11-26T02:09:27Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4455}
+{"ts":"2026-11-26T02:09:29Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4611,"status":500}
+{"ts":"2026-11-26T02:09:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 10/38"}
+{"ts":"2026-11-26T02:09:32Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=28ms","latency_ms":28}
+{"ts":"2026-11-26T02:09:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":151}
+{"ts":"2026-11-26T02:09:43Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":227}
+{"ts":"2026-11-26T02:09:45Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":237}
+{"ts":"2026-11-26T02:09:49Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=34ms","latency_ms":34}
+{"ts":"2026-11-26T02:09:51Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5473,"status":504}
+{"ts":"2026-11-26T02:09:56Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5336,"status":500}
+{"ts":"2026-11-26T02:10:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":197}
+{"ts":"2026-11-26T02:10:07Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":363}
+{"ts":"2026-11-26T02:10:10Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4048}
+{"ts":"2026-11-26T02:10:11Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4835,"status":504}
+{"ts":"2026-11-26T02:10:15Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4196}
+{"ts":"2026-11-26T02:10:20Z","service":"orders-service","level":"WARN","msg":"card declined for order b4ffccf2","status":402,"latency_ms":310}
+{"ts":"2026-11-26T02:10:26Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5340,"status":500}
+{"ts":"2026-11-26T02:10:27Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":160}
+{"ts":"2026-11-26T02:10:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 11/38"}
+{"ts":"2026-11-26T02:10:31Z","service":"orders-db","level":"INFO","msg":"query ok rows=9 duration=42ms","latency_ms":42}
+{"ts":"2026-11-26T02:10:38Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":236}
+{"ts":"2026-11-26T02:10:40Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5050,"status":500}
+{"ts":"2026-11-26T02:10:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":234}
+{"ts":"2026-11-26T02:10:46Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3941}
+{"ts":"2026-11-26T02:10:55Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4857,"status":504}
+{"ts":"2026-11-26T02:10:58Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4771,"status":500}
+{"ts":"2026-11-26T02:11:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=46ms","latency_ms":46}
+{"ts":"2026-11-26T02:11:05Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4917,"status":504}
+{"ts":"2026-11-26T02:11:09Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5091,"status":500}
+{"ts":"2026-11-26T02:11:13Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5270,"status":504}
+{"ts":"2026-11-26T02:11:16Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5060,"status":500}
+{"ts":"2026-11-26T02:11:20Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":218}
+{"ts":"2026-11-26T02:11:25Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4178}
+{"ts":"2026-11-26T02:11:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 12/38"}
+{"ts":"2026-11-26T02:11:31Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4292}
+{"ts":"2026-11-26T02:11:35Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":290}
+{"ts":"2026-11-26T02:11:38Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":200}
+{"ts":"2026-11-26T02:11:40Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4955,"status":500}
+{"ts":"2026-11-26T02:11:45Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3953}
+{"ts":"2026-11-26T02:11:48Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5295,"status":504}
+{"ts":"2026-11-26T02:11:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":167}
+{"ts":"2026-11-26T02:11:56Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5247,"status":500}
+{"ts":"2026-11-26T02:12:03Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5275,"status":504}
+{"ts":"2026-11-26T02:12:03Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":320}
+{"ts":"2026-11-26T02:12:08Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3800}
+{"ts":"2026-11-26T02:12:14Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":148}
+{"ts":"2026-11-26T02:12:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":209}
+{"ts":"2026-11-26T02:12:20Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5253,"status":504}
+{"ts":"2026-11-26T02:12:23Z","service":"orders-db","level":"INFO","msg":"query ok rows=3 duration=26ms","latency_ms":26}
+{"ts":"2026-11-26T02:12:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 13/38"}
+{"ts":"2026-11-26T02:12:30Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5020,"status":504}
+{"ts":"2026-11-26T02:12:33Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":206}
+{"ts":"2026-11-26T02:12:40Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=38ms","latency_ms":38}
+{"ts":"2026-11-26T02:12:44Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4661,"status":500}
+{"ts":"2026-11-26T02:12:45Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4533}
+{"ts":"2026-11-26T02:12:47Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":268}
+{"ts":"2026-11-26T02:12:50Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4673,"status":504}
+{"ts":"2026-11-26T02:12:58Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4933,"status":500}
+{"ts":"2026-11-26T02:13:01Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4558,"status":500}
+{"ts":"2026-11-26T02:13:02Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":239}
+{"ts":"2026-11-26T02:13:12Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4233}
+{"ts":"2026-11-26T02:13:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":180}
+{"ts":"2026-11-26T02:13:12Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":279}
+{"ts":"2026-11-26T02:13:15Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4159}
+{"ts":"2026-11-26T02:13:26Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":249}
+{"ts":"2026-11-26T02:13:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 14/38"}
+{"ts":"2026-11-26T02:13:35Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4891,"status":500}
+{"ts":"2026-11-26T02:13:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":272}
+{"ts":"2026-11-26T02:13:38Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":174}
+{"ts":"2026-11-26T02:13:40Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3813}
+{"ts":"2026-11-26T02:13:46Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4800,"status":504}
+{"ts":"2026-11-26T02:13:49Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":250}
+{"ts":"2026-11-26T02:13:54Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4981,"status":504}
+{"ts":"2026-11-26T02:13:59Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4350}
+{"ts":"2026-11-26T02:14:02Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4531,"status":500}
+{"ts":"2026-11-26T02:14:04Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=26ms","latency_ms":26}
+{"ts":"2026-11-26T02:14:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":258}
+{"ts":"2026-11-26T02:14:13Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4600,"status":500}
+{"ts":"2026-11-26T02:14:14Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4619,"status":504}
+{"ts":"2026-11-26T02:14:17Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3899}
+{"ts":"2026-11-26T02:14:24Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5523,"status":504}
+{"ts":"2026-11-26T02:14:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 15/38"}
+{"ts":"2026-11-26T02:14:31Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":241}
+{"ts":"2026-11-26T02:14:34Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":234}
+{"ts":"2026-11-26T02:14:39Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4750,"status":500}
+{"ts":"2026-11-26T02:14:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":225}
+{"ts":"2026-11-26T02:14:44Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4574}
+{"ts":"2026-11-26T02:14:47Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4558}
+{"ts":"2026-11-26T02:14:52Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5120,"status":500}
+{"ts":"2026-11-26T02:14:56Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":202}
+{"ts":"2026-11-26T02:15:00Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4431}
+{"ts":"2026-11-26T02:15:09Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5477,"status":504}
+{"ts":"2026-11-26T02:15:10Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":311}
+{"ts":"2026-11-26T02:15:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":233}
+{"ts":"2026-11-26T02:15:20Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5057,"status":500}
+{"ts":"2026-11-26T02:15:24Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=32ms","latency_ms":32}
+{"ts":"2026-11-26T02:15:26Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4726,"status":504}
+{"ts":"2026-11-26T02:15:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 16/38"}
+{"ts":"2026-11-26T02:15:31Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5277,"status":500}
+{"ts":"2026-11-26T02:15:38Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5108,"status":504}
+{"ts":"2026-11-26T02:15:39Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4379}
+{"ts":"2026-11-26T02:15:39Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5062,"status":500}
+{"ts":"2026-11-26T02:15:41Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":209}
+{"ts":"2026-11-26T02:15:51Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5329,"status":504}
+{"ts":"2026-11-26T02:15:54Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":244}
+{"ts":"2026-11-26T02:15:56Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=46ms","latency_ms":46}
+{"ts":"2026-11-26T02:16:00Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":183}
+{"ts":"2026-11-26T02:16:04Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5449,"status":500}
+{"ts":"2026-11-26T02:16:07Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3988}
+{"ts":"2026-11-26T02:16:10Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":271}
+{"ts":"2026-11-26T02:16:14Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5354,"status":500}
+{"ts":"2026-11-26T02:16:27Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=28ms","latency_ms":28}
+{"ts":"2026-11-26T02:16:29Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5392,"status":504}
+{"ts":"2026-11-26T02:16:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 17/38"}
+{"ts":"2026-11-26T02:16:32Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4967,"status":500}
+{"ts":"2026-11-26T02:16:34Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4331}
+{"ts":"2026-11-26T02:16:35Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5339,"status":504}
+{"ts":"2026-11-26T02:16:42Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5423,"status":504}
+{"ts":"2026-11-26T02:16:44Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5190,"status":500}
+{"ts":"2026-11-26T02:16:50Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":150}
+{"ts":"2026-11-26T02:16:53Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5254,"status":500}
+{"ts":"2026-11-26T02:16:59Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3886}
+{"ts":"2026-11-26T02:17:01Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5053,"status":504}
+{"ts":"2026-11-26T02:17:02Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3895}
+{"ts":"2026-11-26T02:17:04Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5297,"status":500}
+{"ts":"2026-11-26T02:17:14Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4961,"status":500}
+{"ts":"2026-11-26T02:17:15Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=30ms","latency_ms":30}
+{"ts":"2026-11-26T02:17:19Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5222,"status":504}
+{"ts":"2026-11-26T02:17:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":266}
+{"ts":"2026-11-26T02:17:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 18/38"}
+{"ts":"2026-11-26T02:17:31Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4653,"status":504}
+{"ts":"2026-11-26T02:17:35Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":313}
+{"ts":"2026-11-26T02:17:39Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4138}
+{"ts":"2026-11-26T02:17:41Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":186}
+{"ts":"2026-11-26T02:17:45Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5267,"status":500}
+{"ts":"2026-11-26T02:17:51Z","service":"orders-db","level":"INFO","msg":"query ok rows=5 duration=40ms","latency_ms":40}
+{"ts":"2026-11-26T02:17:52Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5388,"status":504}
+{"ts":"2026-11-26T02:17:55Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5240,"status":500}
+{"ts":"2026-11-26T02:18:03Z","service":"orders-db","level":"INFO","msg":"query ok rows=20 duration=32ms","latency_ms":32}
+{"ts":"2026-11-26T02:18:08Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":347}
+{"ts":"2026-11-26T02:18:08Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":233}
+{"ts":"2026-11-26T02:18:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":172}
+{"ts":"2026-11-26T02:18:14Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":250}
+{"ts":"2026-11-26T02:18:19Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4423}
+{"ts":"2026-11-26T02:18:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":355}
+{"ts":"2026-11-26T02:18:27Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4979,"status":504}
+{"ts":"2026-11-26T02:18:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 19/38"}
+{"ts":"2026-11-26T02:18:38Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":233}
+{"ts":"2026-11-26T02:18:39Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=27ms","latency_ms":27}
+{"ts":"2026-11-26T02:18:40Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5311,"status":500}
+{"ts":"2026-11-26T02:18:44Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4854,"status":504}
+{"ts":"2026-11-26T02:18:48Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=27ms","latency_ms":27}
+{"ts":"2026-11-26T02:18:51Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":339}
+{"ts":"2026-11-26T02:18:53Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5445,"status":504}
+{"ts":"2026-11-26T02:19:00Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":272}
+{"ts":"2026-11-26T02:19:06Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=46ms","latency_ms":46}
+{"ts":"2026-11-26T02:19:08Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":308}
+{"ts":"2026-11-26T02:19:14Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5258,"status":504}
+{"ts":"2026-11-26T02:19:16Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":314}
+{"ts":"2026-11-26T02:19:20Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4893,"status":504}
+{"ts":"2026-11-26T02:19:29Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=41ms","latency_ms":41}
+{"ts":"2026-11-26T02:19:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 20/38"}
+{"ts":"2026-11-26T02:19:31Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":309}
+{"ts":"2026-11-26T02:19:35Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4463}
+{"ts":"2026-11-26T02:19:37Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5428,"status":504}
+{"ts":"2026-11-26T02:19:39Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4636,"status":500}
+{"ts":"2026-11-26T02:19:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":254}
+{"ts":"2026-11-26T02:19:46Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4032}
+{"ts":"2026-11-26T02:19:50Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":252}
+{"ts":"2026-11-26T02:19:51Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4584,"status":500}
+{"ts":"2026-11-26T02:20:03Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5101,"status":504}
+{"ts":"2026-11-26T02:20:05Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5292,"status":500}
+{"ts":"2026-11-26T02:20:12Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5308,"status":504}
+{"ts":"2026-11-26T02:20:13Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4319}
+{"ts":"2026-11-26T02:20:20Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":278}
+{"ts":"2026-11-26T02:20:22Z","service":"orders-db","level":"INFO","msg":"query ok rows=22 duration=32ms","latency_ms":32}
+{"ts":"2026-11-26T02:20:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":217}
+{"ts":"2026-11-26T02:20:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 21/38"}
+{"ts":"2026-11-26T02:20:31Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3938}
+{"ts":"2026-11-26T02:20:33Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4712,"status":504}
+{"ts":"2026-11-26T02:20:35Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":220}
+{"ts":"2026-11-26T02:20:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":152}
+{"ts":"2026-11-26T02:20:46Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":366}
+{"ts":"2026-11-26T02:20:49Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4288}
+{"ts":"2026-11-26T02:20:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":200}
+{"ts":"2026-11-26T02:20:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":158}
+{"ts":"2026-11-26T02:21:06Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4564}
+{"ts":"2026-11-26T02:21:09Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":174}
+{"ts":"2026-11-26T02:21:11Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5235,"status":500}
+{"ts":"2026-11-26T02:21:15Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=43ms","latency_ms":43}
+{"ts":"2026-11-26T02:21:16Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":154}
+{"ts":"2026-11-26T02:21:19Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":210}
+{"ts":"2026-11-26T02:21:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":175}
+{"ts":"2026-11-26T02:21:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 22/38"}
+{"ts":"2026-11-26T02:21:32Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":277}
+{"ts":"2026-11-26T02:21:36Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4535}
+{"ts":"2026-11-26T02:21:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":233}
+{"ts":"2026-11-26T02:21:40Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5517,"status":504}
+{"ts":"2026-11-26T02:21:41Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5433,"status":500}
+{"ts":"2026-11-26T02:21:50Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":235}
+{"ts":"2026-11-26T02:21:55Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4592}
+{"ts":"2026-11-26T02:21:57Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5070,"status":504}
+{"ts":"2026-11-26T02:22:01Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5156,"status":500}
+{"ts":"2026-11-26T02:22:05Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3910}
+{"ts":"2026-11-26T02:22:08Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":258}
+{"ts":"2026-11-26T02:22:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":225}
+{"ts":"2026-11-26T02:22:15Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":316}
+{"ts":"2026-11-26T02:22:22Z","service":"orders-db","level":"INFO","msg":"query ok rows=3 duration=26ms","latency_ms":26}
+{"ts":"2026-11-26T02:22:25Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4981,"status":504}
+{"ts":"2026-11-26T02:22:25Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4905,"status":500}
+{"ts":"2026-11-26T02:22:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 23/38"}
+{"ts":"2026-11-26T02:22:33Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":188}
+{"ts":"2026-11-26T02:22:40Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5346,"status":500}
+{"ts":"2026-11-26T02:22:41Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4451}
+{"ts":"2026-11-26T02:22:47Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":242}
+{"ts":"2026-11-26T02:22:56Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4289}
+{"ts":"2026-11-26T02:22:56Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":266}
+{"ts":"2026-11-26T02:22:57Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":258}
+{"ts":"2026-11-26T02:23:01Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4775,"status":504}
+{"ts":"2026-11-26T02:23:01Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4335}
+{"ts":"2026-11-26T02:23:02Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5367,"status":500}
+{"ts":"2026-11-26T02:23:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":201}
+{"ts":"2026-11-26T02:23:15Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5280,"status":500}
+{"ts":"2026-11-26T02:23:22Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":165}
+{"ts":"2026-11-26T02:23:27Z","service":"orders-db","level":"INFO","msg":"query ok rows=29 duration=38ms","latency_ms":38}
+{"ts":"2026-11-26T02:23:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 24/38"}
+{"ts":"2026-11-26T02:23:32Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":351}
+{"ts":"2026-11-26T02:23:33Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5097,"status":504}
+{"ts":"2026-11-26T02:23:36Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3915}
+{"ts":"2026-11-26T02:23:42Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":279}
+{"ts":"2026-11-26T02:23:47Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":185}
+{"ts":"2026-11-26T02:23:47Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4257}
+{"ts":"2026-11-26T02:23:50Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":243}
+{"ts":"2026-11-26T02:23:51Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4829,"status":504}
+{"ts":"2026-11-26T02:24:01Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5240,"status":504}
+{"ts":"2026-11-26T02:24:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":251}
+{"ts":"2026-11-26T02:24:12Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4222}
+{"ts":"2026-11-26T02:24:14Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5426,"status":504}
+{"ts":"2026-11-26T02:24:17Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":311}
+{"ts":"2026-11-26T02:24:25Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4150}
+{"ts":"2026-11-26T02:24:26Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5491,"status":504}
+{"ts":"2026-11-26T02:24:26Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5062,"status":500}
+{"ts":"2026-11-26T02:24:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 25/38"}
+{"ts":"2026-11-26T02:24:32Z","service":"orders-db","level":"INFO","msg":"query ok rows=22 duration=34ms","latency_ms":34}
+{"ts":"2026-11-26T02:24:39Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":246}
+{"ts":"2026-11-26T02:24:45Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":158}
+{"ts":"2026-11-26T02:24:45Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":274}
+{"ts":"2026-11-26T02:24:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":210}
+{"ts":"2026-11-26T02:24:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":348}
+{"ts":"2026-11-26T02:24:55Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4287}
+{"ts":"2026-11-26T02:25:01Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4512}
+{"ts":"2026-11-26T02:25:08Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4645,"status":504}
+{"ts":"2026-11-26T02:25:11Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":280}
+{"ts":"2026-11-26T02:25:13Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5439,"status":504}
+{"ts":"2026-11-26T02:25:20Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5130,"status":500}
+{"ts":"2026-11-26T02:25:25Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4588,"status":504}
+{"ts":"2026-11-26T02:25:26Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4342}
+{"ts":"2026-11-26T02:25:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 26/38"}
+{"ts":"2026-11-26T02:25:30Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4676,"status":500}
+{"ts":"2026-11-26T02:25:34Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4969,"status":504}
+{"ts":"2026-11-26T02:25:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":281}
+{"ts":"2026-11-26T02:25:41Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3843}
+{"ts":"2026-11-26T02:25:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":232}
+{"ts":"2026-11-26T02:25:52Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5444,"status":504}
+{"ts":"2026-11-26T02:25:55Z","service":"orders-db","level":"INFO","msg":"query ok rows=20 duration=39ms","latency_ms":39}
+{"ts":"2026-11-26T02:25:59Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5262,"status":500}
+{"ts":"2026-11-26T02:26:00Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":190}
+{"ts":"2026-11-26T02:26:07Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5158,"status":500}
+{"ts":"2026-11-26T02:26:12Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4011}
+{"ts":"2026-11-26T02:26:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":200}
+{"ts":"2026-11-26T02:26:16Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":224}
+{"ts":"2026-11-26T02:26:17Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4314}
+{"ts":"2026-11-26T02:26:24Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5204,"status":504}
+{"ts":"2026-11-26T02:26:26Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":303}
+{"ts":"2026-11-26T02:26:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 27/38"}
+{"ts":"2026-11-26T02:26:33Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5147,"status":504}
+{"ts":"2026-11-26T02:26:36Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=39ms","latency_ms":39}
+{"ts":"2026-11-26T02:26:38Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5396,"status":500}
+{"ts":"2026-11-26T02:26:42Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5363,"status":504}
+{"ts":"2026-11-26T02:26:49Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":293}
+{"ts":"2026-11-26T02:26:55Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=34ms","latency_ms":34}
+{"ts":"2026-11-26T02:26:55Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5438,"status":504}
+{"ts":"2026-11-26T02:27:04Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5312,"status":504}
+{"ts":"2026-11-26T02:27:06Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4530}
+{"ts":"2026-11-26T02:27:08Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4647,"status":500}
+{"ts":"2026-11-26T02:27:15Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4668,"status":504}
+{"ts":"2026-11-26T02:27:22Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5497,"status":500}
+{"ts":"2026-11-26T02:27:22Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4225}
+{"ts":"2026-11-26T02:27:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":184}
+{"ts":"2026-11-26T02:27:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 28/38"}
+{"ts":"2026-11-26T02:27:30Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5219,"status":500}
+{"ts":"2026-11-26T02:27:34Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4332}
+{"ts":"2026-11-26T02:27:36Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4707,"status":500}
+{"ts":"2026-11-26T02:27:37Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":194}
+{"ts":"2026-11-26T02:27:49Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5314,"status":504}
+{"ts":"2026-11-26T02:27:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":235}
+{"ts":"2026-11-26T02:27:53Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4524,"status":500}
+{"ts":"2026-11-26T02:27:59Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4347}
+{"ts":"2026-11-26T02:28:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":185}
+{"ts":"2026-11-26T02:28:07Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4140}
+{"ts":"2026-11-26T02:28:08Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":210}
+{"ts":"2026-11-26T02:28:16Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4723,"status":504}
+{"ts":"2026-11-26T02:28:20Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4434}
+{"ts":"2026-11-26T02:28:21Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":265}
+{"ts":"2026-11-26T02:28:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":287}
+{"ts":"2026-11-26T02:28:28Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":263}
+{"ts":"2026-11-26T02:28:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 29/38"}
+{"ts":"2026-11-26T02:28:37Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":195}
+{"ts":"2026-11-26T02:28:44Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5496,"status":500}
+{"ts":"2026-11-26T02:28:44Z","service":"orders-db","level":"INFO","msg":"query ok rows=15 duration=35ms","latency_ms":35}
+{"ts":"2026-11-26T02:28:48Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":294}
+{"ts":"2026-11-26T02:28:48Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":165}
+{"ts":"2026-11-26T02:28:51Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4573,"status":504}
+{"ts":"2026-11-26T02:28:57Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4350}
+{"ts":"2026-11-26T02:29:03Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5069,"status":504}
+{"ts":"2026-11-26T02:29:06Z","service":"orders-db","level":"INFO","msg":"query ok rows=7 duration=47ms","latency_ms":47}
+{"ts":"2026-11-26T02:29:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":188}
+{"ts":"2026-11-26T02:29:11Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":353}
+{"ts":"2026-11-26T02:29:15Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4533}
+{"ts":"2026-11-26T02:29:16Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5131,"status":500}
+{"ts":"2026-11-26T02:29:29Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4619,"status":504}
+{"ts":"2026-11-26T02:29:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 30/38"}
+{"ts":"2026-11-26T02:29:32Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5345,"status":500}
+{"ts":"2026-11-26T02:29:39Z","service":"api-gateway","level":"WARN","msg":"card declined for order 0a06451e","status":402,"latency_ms":164}
+{"ts":"2026-11-26T02:29:42Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5242,"status":500}
+{"ts":"2026-11-26T02:29:43Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4797,"status":504}
+{"ts":"2026-11-26T02:29:44Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=35ms","latency_ms":35}
+{"ts":"2026-11-26T02:29:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":209}
+{"ts":"2026-11-26T02:29:56Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":256}
+{"ts":"2026-11-26T02:29:58Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4246}
+{"ts":"2026-11-26T02:30:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=32ms","latency_ms":32}
+{"ts":"2026-11-26T02:30:01Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5538,"status":504}
+{"ts":"2026-11-26T02:30:03Z","service":"orders-service","level":"ERROR","msg":"idempotency key conflict for request 5384bdfd-6f13-4dff-a70d-4f26a5679f24","status":500,"latency_ms":286}
+{"ts":"2026-11-26T02:30:15Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5411,"status":500}
+{"ts":"2026-11-26T02:30:19Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5325,"status":504}
+{"ts":"2026-11-26T02:30:19Z","service":"orders-db","level":"INFO","msg":"query ok rows=23 duration=34ms","latency_ms":34}
+{"ts":"2026-11-26T02:30:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":156}
+{"ts":"2026-11-26T02:30:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 31/38"}
+{"ts":"2026-11-26T02:30:31Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5518,"status":504}
+{"ts":"2026-11-26T02:30:33Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5164,"status":500}
+{"ts":"2026-11-26T02:30:34Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=34ms","latency_ms":34}
+{"ts":"2026-11-26T02:30:40Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5116,"status":500}
+{"ts":"2026-11-26T02:30:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":205}
+{"ts":"2026-11-26T02:30:57Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4604,"status":504}
+{"ts":"2026-11-26T02:30:59Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=26ms","latency_ms":26}
+{"ts":"2026-11-26T02:30:59Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5234,"status":500}
+{"ts":"2026-11-26T02:31:05Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3864}
+{"ts":"2026-11-26T02:31:06Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5530,"status":504}
+{"ts":"2026-11-26T02:31:08Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4574,"status":500}
+{"ts":"2026-11-26T02:31:10Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5255,"status":504}
+{"ts":"2026-11-26T02:31:18Z","service":"orders-db","level":"INFO","msg":"query ok rows=23 duration=31ms","latency_ms":31}
+{"ts":"2026-11-26T02:31:20Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":359}
+{"ts":"2026-11-26T02:31:20Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5072,"status":504}
+{"ts":"2026-11-26T02:31:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 32/38"}
+{"ts":"2026-11-26T02:31:32Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4909,"status":504}
+{"ts":"2026-11-26T02:31:35Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5095,"status":500}
+{"ts":"2026-11-26T02:31:39Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=30ms","latency_ms":30}
+{"ts":"2026-11-26T02:31:40Z","service":"orders-service","level":"WARN","msg":"card declined for order 97563f3a","status":402,"latency_ms":240}
+{"ts":"2026-11-26T02:31:47Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4575,"status":504}
+{"ts":"2026-11-26T02:31:51Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4479}
+{"ts":"2026-11-26T02:31:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":194}
+{"ts":"2026-11-26T02:31:54Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5190,"status":500}
+{"ts":"2026-11-26T02:32:01Z","service":"orders-service","level":"WARN","msg":"card declined for order 3088e426","status":402,"latency_ms":361}
+{"ts":"2026-11-26T02:32:02Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4300}
+{"ts":"2026-11-26T02:32:07Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4909,"status":504}
+{"ts":"2026-11-26T02:32:17Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":206}
+{"ts":"2026-11-26T02:32:18Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":160}
+{"ts":"2026-11-26T02:32:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":224}
+{"ts":"2026-11-26T02:32:26Z","service":"orders-db","level":"INFO","msg":"query ok rows=21 duration=43ms","latency_ms":43}
+{"ts":"2026-11-26T02:32:26Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4531,"status":500}
+{"ts":"2026-11-26T02:32:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 33/38"}
+{"ts":"2026-11-26T02:32:31Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5439,"status":504}
+{"ts":"2026-11-26T02:32:34Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4140}
+{"ts":"2026-11-26T02:32:41Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4654,"status":500}
+{"ts":"2026-11-26T02:32:43Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4780,"status":504}
+{"ts":"2026-11-26T02:32:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":252}
+{"ts":"2026-11-26T02:32:55Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=27ms","latency_ms":27}
+{"ts":"2026-11-26T02:32:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":152}
+{"ts":"2026-11-26T02:33:00Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":334}
+{"ts":"2026-11-26T02:33:04Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5553,"status":504}
+{"ts":"2026-11-26T02:33:08Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4428}
+{"ts":"2026-11-26T02:33:13Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4831,"status":500}
+{"ts":"2026-11-26T02:33:19Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4589,"status":504}
+{"ts":"2026-11-26T02:33:26Z","service":"orders-db","level":"INFO","msg":"query ok rows=3 duration=45ms","latency_ms":45}
+{"ts":"2026-11-26T02:33:27Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4912,"status":500}
+{"ts":"2026-11-26T02:33:28Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5549,"status":504}
+{"ts":"2026-11-26T02:33:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 34/38"}
+{"ts":"2026-11-26T02:33:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":271}
+{"ts":"2026-11-26T02:33:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":207}
+{"ts":"2026-11-26T02:33:42Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4597,"status":500}
+{"ts":"2026-11-26T02:33:44Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4216}
+{"ts":"2026-11-26T02:33:49Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":257}
+{"ts":"2026-11-26T02:33:50Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=40ms","latency_ms":40}
+{"ts":"2026-11-26T02:33:52Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4632,"status":504}
+{"ts":"2026-11-26T02:34:03Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":218}
+{"ts":"2026-11-26T02:34:11Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":272}
+{"ts":"2026-11-26T02:34:11Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=33ms","latency_ms":33}
+{"ts":"2026-11-26T02:34:12Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5379,"status":504}
+{"ts":"2026-11-26T02:34:18Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5376,"status":500}
+{"ts":"2026-11-26T02:34:21Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3782}
+{"ts":"2026-11-26T02:34:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":227}
+{"ts":"2026-11-26T02:34:26Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5526,"status":504}
+{"ts":"2026-11-26T02:34:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 35/38"}
+{"ts":"2026-11-26T02:34:30Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":254}
+{"ts":"2026-11-26T02:34:34Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4394}
+{"ts":"2026-11-26T02:34:39Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":334}
+{"ts":"2026-11-26T02:34:43Z","service":"api-gateway","level":"WARN","msg":"card declined for order 6c0fcc45","status":402,"latency_ms":227}
+{"ts":"2026-11-26T02:34:47Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4369}
+{"ts":"2026-11-26T02:34:51Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5034,"status":500}
+{"ts":"2026-11-26T02:34:55Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":180}
+{"ts":"2026-11-26T02:35:07Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5223,"status":500}
+{"ts":"2026-11-26T02:35:09Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":187}
+{"ts":"2026-11-26T02:35:09Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4256}
+{"ts":"2026-11-26T02:35:13Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4832,"status":504}
+{"ts":"2026-11-26T02:35:15Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3941}
+{"ts":"2026-11-26T02:35:21Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5182,"status":500}
+{"ts":"2026-11-26T02:35:24Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":319}
+{"ts":"2026-11-26T02:35:24Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4585,"status":504}
+{"ts":"2026-11-26T02:35:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 36/38"}
+{"ts":"2026-11-26T02:35:35Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5187,"status":504}
+{"ts":"2026-11-26T02:35:36Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4674,"status":500}
+{"ts":"2026-11-26T02:35:36Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4074}
+{"ts":"2026-11-26T02:35:49Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5254,"status":504}
+{"ts":"2026-11-26T02:35:52Z","service":"orders-db","level":"INFO","msg":"query ok rows=21 duration=27ms","latency_ms":27}
+{"ts":"2026-11-26T02:35:57Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":190}
+{"ts":"2026-11-26T02:35:58Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5442,"status":500}
+{"ts":"2026-11-26T02:36:02Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5207,"status":500}
+{"ts":"2026-11-26T02:36:04Z","service":"orders-db","level":"INFO","msg":"query ok rows=1 duration=47ms","latency_ms":47}
+{"ts":"2026-11-26T02:36:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":150}
+{"ts":"2026-11-26T02:36:17Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4741,"status":504}
+{"ts":"2026-11-26T02:36:19Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4291}
+{"ts":"2026-11-26T02:36:20Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":219}
+{"ts":"2026-11-26T02:36:21Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":349}
+{"ts":"2026-11-26T02:36:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 37/38"}
+{"ts":"2026-11-26T02:36:30Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4915,"status":504}
+{"ts":"2026-11-26T02:36:35Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4565}
+{"ts":"2026-11-26T02:36:35Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4622,"status":500}
+{"ts":"2026-11-26T02:36:44Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":358}
+{"ts":"2026-11-26T02:36:45Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5341,"status":504}
+{"ts":"2026-11-26T02:36:49Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=34ms","latency_ms":34}
+{"ts":"2026-11-26T02:36:51Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4666,"status":504}
+{"ts":"2026-11-26T02:36:54Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":5384,"status":500}
+{"ts":"2026-11-26T02:37:02Z","service":"orders-db","level":"INFO","msg":"query ok rows=9 duration=37ms","latency_ms":37}
+{"ts":"2026-11-26T02:37:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":224}
+{"ts":"2026-11-26T02:37:11Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4668,"status":500}
+{"ts":"2026-11-26T02:37:17Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":206}
+{"ts":"2026-11-26T02:37:17Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4687,"status":504}
+{"ts":"2026-11-26T02:37:17Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=24ms","latency_ms":24}
+{"ts":"2026-11-26T02:37:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":181}
+{"ts":"2026-11-26T02:37:30Z","service":"billing-batch","level":"INFO","msg":"processed invoice batch 38/38"}
+{"ts":"2026-11-26T02:37:32Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5521,"status":504}
+{"ts":"2026-11-26T02:37:34Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":230}
+{"ts":"2026-11-26T02:37:36Z","service":"orders-service","level":"ERROR","msg":"query timeout after 5000ms reading invoices","latency_ms":4865,"status":500}
+{"ts":"2026-11-26T02:37:42Z","service":"orders-db","level":"INFO","msg":"query ok rows=29 duration=28ms","latency_ms":28}
+{"ts":"2026-11-26T02:37:47Z","service":"api-gateway","level":"WARN","msg":"card declined for order c118c537","status":402,"latency_ms":161}
+{"ts":"2026-11-26T02:37:56Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":185}
+{"ts":"2026-11-26T02:37:56Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3966}
+{"ts":"2026-11-26T02:37:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":150}
+{"ts":"2026-11-26T02:38:00Z","kind":"change","service":"billing-batch","type":"job","msg":"Fin del job billing-reconciliation"}
+{"ts":"2026-11-26T02:38:05Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":195}
+{"ts":"2026-11-26T02:38:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":146}
+{"ts":"2026-11-26T02:38:10Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":3830}
+{"ts":"2026-11-26T02:38:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":137}
+{"ts":"2026-11-26T02:38:12Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":196}
+{"ts":"2026-11-26T02:38:16Z","service":"orders-db","level":"ERROR","msg":"lock wait timeout exceeded on table invoices after 4200ms","latency_ms":4348}
+{"ts":"2026-11-26T02:38:25Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4848,"status":504}
+{"ts":"2026-11-26T02:38:28Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":235}
+{"ts":"2026-11-26T02:38:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=17ms","latency_ms":17}
+{"ts":"2026-11-26T02:38:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":202}
+{"ts":"2026-11-26T02:38:37Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4795,"status":504}
+{"ts":"2026-11-26T02:38:43Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":175}
+{"ts":"2026-11-26T02:38:50Z","service":"orders-db","level":"INFO","msg":"query ok rows=18 duration=18ms","latency_ms":18}
+{"ts":"2026-11-26T02:38:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":186}
+{"ts":"2026-11-26T02:38:54Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":4890,"status":504}
+{"ts":"2026-11-26T02:39:00Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":182}
+{"ts":"2026-11-26T02:39:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":113}
+{"ts":"2026-11-26T02:39:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=22ms","latency_ms":22}
+{"ts":"2026-11-26T02:39:14Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":150}
+{"ts":"2026-11-26T02:39:16Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=23ms","latency_ms":23}
+{"ts":"2026-11-26T02:39:19Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":119}
+{"ts":"2026-11-26T02:39:27Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T02:39:35Z","service":"orders-service","level":"WARN","msg":"card declined for order f36e40d6","status":402,"latency_ms":145}
+{"ts":"2026-11-26T02:39:35Z","service":"orders-db","level":"INFO","msg":"query ok rows=18 duration=17ms","latency_ms":17}
+{"ts":"2026-11-26T02:39:36Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":101}
+{"ts":"2026-11-26T02:39:37Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":117}
+{"ts":"2026-11-26T02:39:43Z","service":"api-gateway","level":"ERROR","msg":"504 Gateway Timeout from orders-service","latency_ms":5459,"status":504}
+{"ts":"2026-11-26T02:39:48Z","service":"orders-db","level":"INFO","msg":"query ok rows=18 duration=20ms","latency_ms":20}
+{"ts":"2026-11-26T02:39:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":180}
+{"ts":"2026-11-26T02:39:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T02:40:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:40:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T02:40:09Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:40:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:40:13Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":97}
+{"ts":"2026-11-26T02:40:22Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T02:40:29Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:40:35Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:40:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:40:37Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:40:40Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":98}
+{"ts":"2026-11-26T02:40:45Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T02:40:49Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":96}
+{"ts":"2026-11-26T02:40:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":53}
+{"ts":"2026-11-26T02:40:54Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:41:06Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:41:08Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T02:41:09Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T02:41:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T02:41:21Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":109}
+{"ts":"2026-11-26T02:41:24Z","service":"orders-db","level":"INFO","msg":"query ok rows=12 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:41:24Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:41:26Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T02:41:33Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T02:41:34Z","service":"orders-db","level":"INFO","msg":"query ok rows=13 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:41:45Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T02:41:46Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":112}
+{"ts":"2026-11-26T02:41:50Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:41:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:41:58Z","service":"orders-db","level":"INFO","msg":"query ok rows=27 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:42:02Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:42:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":49}
+{"ts":"2026-11-26T02:42:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":51}
+{"ts":"2026-11-26T02:42:13Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:42:16Z","service":"orders-db","level":"INFO","msg":"query ok rows=9 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:42:20Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":119}
+{"ts":"2026-11-26T02:42:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T02:42:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":109}
+{"ts":"2026-11-26T02:42:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=36 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T02:42:36Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":107}
+{"ts":"2026-11-26T02:42:38Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:42:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:42:45Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:42:48Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T02:42:55Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T02:43:02Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":53}
+{"ts":"2026-11-26T02:43:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=5 duration=8ms","latency_ms":8}
+{"ts":"2026-11-26T02:43:06Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":91}
+{"ts":"2026-11-26T02:43:12Z","service":"orders-service","level":"WARN","msg":"card declined for order 0550e78a","status":402,"latency_ms":117}
+{"ts":"2026-11-26T02:43:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T02:43:19Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:43:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":66}
+{"ts":"2026-11-26T02:43:32Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":57}
+{"ts":"2026-11-26T02:43:34Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T02:43:41Z","service":"orders-db","level":"INFO","msg":"query ok rows=22 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:43:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T02:43:46Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":122}
+{"ts":"2026-11-26T02:43:53Z","service":"orders-service","level":"WARN","msg":"card declined for order 28eb6d95","status":402,"latency_ms":89}
+{"ts":"2026-11-26T02:43:55Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:43:58Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T02:44:02Z","service":"orders-db","level":"INFO","msg":"query ok rows=24 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:44:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":50}
+{"ts":"2026-11-26T02:44:07Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:44:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T02:44:15Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":91}
+{"ts":"2026-11-26T02:44:25Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:44:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T02:44:32Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":111}
+{"ts":"2026-11-26T02:44:38Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T02:44:40Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:44:43Z","service":"orders-service","level":"ERROR","msg":"idempotency key conflict for request a81945a7-0804-4c80-adad-8b4de3fa838a","status":500,"latency_ms":71}
+{"ts":"2026-11-26T02:44:43Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:44:50Z","service":"orders-db","level":"INFO","msg":"query ok rows=16 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:44:50Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T02:44:52Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T02:45:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T02:45:10Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:45:11Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":114}
+{"ts":"2026-11-26T02:45:15Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":111}
+{"ts":"2026-11-26T02:45:16Z","service":"orders-db","level":"INFO","msg":"query ok rows=9 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T02:45:18Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T02:45:23Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:45:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":90}
+{"ts":"2026-11-26T02:45:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T02:45:36Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:45:40Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":114}
+{"ts":"2026-11-26T02:45:47Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:45:49Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":113}
+{"ts":"2026-11-26T02:45:52Z","service":"orders-db","level":"INFO","msg":"query ok rows=30 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:45:56Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:46:01Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":57}
+{"ts":"2026-11-26T02:46:02Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":113}
+{"ts":"2026-11-26T02:46:02Z","service":"orders-db","level":"INFO","msg":"query ok rows=25 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:46:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T02:46:18Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":102}
+{"ts":"2026-11-26T02:46:21Z","service":"orders-db","level":"INFO","msg":"query ok rows=28 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:46:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T02:46:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":102}
+{"ts":"2026-11-26T02:46:37Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T02:46:40Z","service":"orders-db","level":"INFO","msg":"query ok rows=12 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:46:44Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":97}
+{"ts":"2026-11-26T02:46:45Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":57}
+{"ts":"2026-11-26T02:46:54Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T02:46:54Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:46:55Z","service":"orders-db","level":"INFO","msg":"query ok rows=13 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:47:08Z","service":"orders-service","level":"WARN","msg":"card declined for order 0f2f8500","status":402,"latency_ms":114}
+{"ts":"2026-11-26T02:47:09Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:47:09Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T02:47:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T02:47:20Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":100}
+{"ts":"2026-11-26T02:47:22Z","service":"orders-db","level":"INFO","msg":"query ok rows=16 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:47:28Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":112}
+{"ts":"2026-11-26T02:47:28Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:47:31Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:47:32Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:47:42Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":93}
+{"ts":"2026-11-26T02:47:45Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:47:46Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T02:47:52Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":86}
+{"ts":"2026-11-26T02:47:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":99}
+{"ts":"2026-11-26T02:48:00Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T02:48:06Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":109}
+{"ts":"2026-11-26T02:48:13Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T02:48:14Z","service":"orders-db","level":"INFO","msg":"query ok rows=18 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:48:16Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T02:48:25Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T02:48:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":109}
+{"ts":"2026-11-26T02:48:27Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=8ms","latency_ms":8}
+{"ts":"2026-11-26T02:48:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=30 duration=8ms","latency_ms":8}
+{"ts":"2026-11-26T02:48:37Z","service":"api-gateway","level":"WARN","msg":"card declined for order 95b73621","status":402,"latency_ms":64}
+{"ts":"2026-11-26T02:48:43Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T02:48:47Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T02:48:53Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":102}
+{"ts":"2026-11-26T02:48:57Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:48:58Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":49}
+{"ts":"2026-11-26T02:49:03Z","service":"api-gateway","level":"ERROR","msg":"idempotency key conflict for request 57c5500b-b3cc-47af-a2b8-06d3fc0a2a93","status":500,"latency_ms":53}
+{"ts":"2026-11-26T02:49:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:49:10Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T02:49:14Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:49:19Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:49:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T02:49:25Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T02:49:26Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:49:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=6 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:49:34Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":57}
+{"ts":"2026-11-26T02:49:45Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:49:48Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":59}
+{"ts":"2026-11-26T02:49:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T02:49:56Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:49:57Z","service":"orders-db","level":"INFO","msg":"query ok rows=30 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:50:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:50:01Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:50:03Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T02:50:16Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":74}
+{"ts":"2026-11-26T02:50:18Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:50:20Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T02:50:23Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":98}
+{"ts":"2026-11-26T02:50:26Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T02:50:32Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:50:41Z","service":"orders-db","level":"INFO","msg":"query ok rows=39 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:50:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":56}
+{"ts":"2026-11-26T02:50:43Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":96}
+{"ts":"2026-11-26T02:50:47Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:50:49Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":98}
+{"ts":"2026-11-26T02:50:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:51:00Z","service":"orders-db","level":"INFO","msg":"query ok rows=18 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:51:04Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":87}
+{"ts":"2026-11-26T02:51:07Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":67}
+{"ts":"2026-11-26T02:51:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T02:51:17Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:51:22Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T02:51:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":53}
+{"ts":"2026-11-26T02:51:31Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:51:35Z","service":"orders-db","level":"INFO","msg":"query ok rows=32 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:51:37Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":62}
+{"ts":"2026-11-26T02:51:43Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T02:51:46Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T02:51:52Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:51:53Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":60}
+{"ts":"2026-11-26T02:51:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:52:06Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":59}
+{"ts":"2026-11-26T02:52:06Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":110}
+{"ts":"2026-11-26T02:52:09Z","service":"orders-db","level":"INFO","msg":"query ok rows=2 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:52:11Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T02:52:15Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:52:18Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:52:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":61}
+{"ts":"2026-11-26T02:52:29Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T02:52:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=12 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:52:39Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":83}
+{"ts":"2026-11-26T02:52:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T02:52:45Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:52:47Z","service":"orders-db","level":"INFO","msg":"query ok rows=17 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T02:52:54Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":62}
+{"ts":"2026-11-26T02:52:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":72}
+{"ts":"2026-11-26T02:53:02Z","service":"api-gateway","level":"WARN","msg":"card declined for order dd2afd72","status":402,"latency_ms":59}
+{"ts":"2026-11-26T02:53:03Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":106}
+{"ts":"2026-11-26T02:53:11Z","service":"orders-db","level":"INFO","msg":"query ok rows=30 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:53:19Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":91}
+{"ts":"2026-11-26T02:53:22Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":115}
+{"ts":"2026-11-26T02:53:24Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T02:53:25Z","service":"orders-db","level":"INFO","msg":"query ok rows=12 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:53:28Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T02:53:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=4 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:53:37Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":106}
+{"ts":"2026-11-26T02:53:39Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":80}
+{"ts":"2026-11-26T02:53:49Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:53:50Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:53:56Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:53:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":99}
+{"ts":"2026-11-26T02:54:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":50}
+{"ts":"2026-11-26T02:54:05Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":93}
+{"ts":"2026-11-26T02:54:08Z","service":"orders-db","level":"INFO","msg":"query ok rows=33 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T02:54:13Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":96}
+{"ts":"2026-11-26T02:54:15Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:54:19Z","service":"orders-db","level":"INFO","msg":"query ok rows=23 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:54:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T02:54:24Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T02:54:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=21 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:54:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T02:54:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:54:47Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":122}
+{"ts":"2026-11-26T02:54:47Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:54:52Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T02:54:57Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T02:55:01Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:55:02Z","service":"orders-db","level":"INFO","msg":"query ok rows=34 duration=13ms","latency_ms":13}
+{"ts":"2026-11-26T02:55:07Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:55:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":85}
+{"ts":"2026-11-26T02:55:18Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":97}
+{"ts":"2026-11-26T02:55:20Z","service":"orders-db","level":"INFO","msg":"query ok rows=7 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:55:27Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":81}
+{"ts":"2026-11-26T02:55:28Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":121}
+{"ts":"2026-11-26T02:55:33Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":52}
+{"ts":"2026-11-26T02:55:39Z","service":"orders-db","level":"INFO","msg":"query ok rows=27 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:55:42Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":109}
+{"ts":"2026-11-26T02:55:44Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":63}
+{"ts":"2026-11-26T02:55:51Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T02:55:54Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":120}
+{"ts":"2026-11-26T02:55:56Z","service":"orders-db","level":"INFO","msg":"query ok rows=13 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:56:02Z","service":"orders-db","level":"INFO","msg":"query ok rows=3 duration=8ms","latency_ms":8}
+{"ts":"2026-11-26T02:56:04Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":71}
+{"ts":"2026-11-26T02:56:11Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":122}
+{"ts":"2026-11-26T02:56:16Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":49}
+{"ts":"2026-11-26T02:56:17Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T02:56:20Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":92}
+{"ts":"2026-11-26T02:56:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":93}
+{"ts":"2026-11-26T02:56:29Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":49}
+{"ts":"2026-11-26T02:56:30Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T02:56:35Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":69}
+{"ts":"2026-11-26T02:56:37Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":98}
+{"ts":"2026-11-26T02:56:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":82}
+{"ts":"2026-11-26T02:56:52Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:56:55Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":91}
+{"ts":"2026-11-26T02:56:59Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":62}
+{"ts":"2026-11-26T02:57:02Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T02:57:05Z","service":"orders-db","level":"INFO","msg":"query ok rows=8 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:57:10Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":119}
+{"ts":"2026-11-26T02:57:17Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":55}
+{"ts":"2026-11-26T02:57:20Z","service":"orders-db","level":"INFO","msg":"query ok rows=11 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:57:22Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:57:24Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":58}
+{"ts":"2026-11-26T02:57:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":96}
+{"ts":"2026-11-26T02:57:39Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":65}
+{"ts":"2026-11-26T02:57:41Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":88}
+{"ts":"2026-11-26T02:57:42Z","service":"orders-db","level":"INFO","msg":"query ok rows=23 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:57:46Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":55}
+{"ts":"2026-11-26T02:57:48Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":98}
+{"ts":"2026-11-26T02:57:54Z","service":"orders-db","level":"INFO","msg":"query ok rows=31 duration=14ms","latency_ms":14}
+{"ts":"2026-11-26T02:57:56Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T02:58:01Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:58:05Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":79}
+{"ts":"2026-11-26T02:58:09Z","service":"orders-db","level":"INFO","msg":"query ok rows=40 duration=9ms","latency_ms":9}
+{"ts":"2026-11-26T02:58:10Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T02:58:18Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":76}
+{"ts":"2026-11-26T02:58:25Z","service":"orders-db","level":"INFO","msg":"query ok rows=19 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:58:27Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":112}
+{"ts":"2026-11-26T02:58:27Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":64}
+{"ts":"2026-11-26T02:58:33Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T02:58:37Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":94}
+{"ts":"2026-11-26T02:58:39Z","service":"orders-db","level":"INFO","msg":"query ok rows=14 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:58:42Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":54}
+{"ts":"2026-11-26T02:58:46Z","service":"orders-db","level":"INFO","msg":"query ok rows=37 duration=8ms","latency_ms":8}
+{"ts":"2026-11-26T02:58:52Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":68}
+{"ts":"2026-11-26T02:58:52Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":89}
+{"ts":"2026-11-26T02:59:00Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T02:59:02Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:59:12Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":51}
+{"ts":"2026-11-26T02:59:13Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":103}
+{"ts":"2026-11-26T02:59:14Z","service":"orders-db","level":"INFO","msg":"query ok rows=12 duration=10ms","latency_ms":10}
+{"ts":"2026-11-26T02:59:21Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":73}
+{"ts":"2026-11-26T02:59:24Z","service":"orders-db","level":"INFO","msg":"query ok rows=38 duration=11ms","latency_ms":11}
+{"ts":"2026-11-26T02:59:30Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":92}
+{"ts":"2026-11-26T02:59:32Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":78}
+{"ts":"2026-11-26T02:59:34Z","service":"orders-db","level":"INFO","msg":"query ok rows=1 duration=12ms","latency_ms":12}
+{"ts":"2026-11-26T02:59:43Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":77}
+{"ts":"2026-11-26T02:59:48Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":84}
+{"ts":"2026-11-26T02:59:57Z","service":"orders-db","level":"INFO","msg":"query ok rows=10 duration=15ms","latency_ms":15}
+{"ts":"2026-11-26T02:59:57Z","service":"api-gateway","level":"INFO","msg":"GET /api/orders status=200","status":200,"latency_ms":75}
+{"ts":"2026-11-26T02:59:58Z","service":"orders-service","level":"INFO","msg":"GET /orders status=200","status":200,"latency_ms":69}

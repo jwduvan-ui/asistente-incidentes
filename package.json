@@ -1,0 +1,13 @@
+{
+  "name": "asistente-incidentes",
+  "version": "1.0.0",
+  "description": "Analiza logs de un incidente: anomalías, causa probable, impacto en el SLO y borrador de postmortem.",
+  "license": "MIT",
+  "private": true,
+  "bin": { "asistente-incidentes": "cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "samples": "node scripts/generate-samples.js"
+  },
+  "engines": { "node": ">=18" }
+}

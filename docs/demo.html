@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asistente de incidentes</title>
+<meta name="description" content="Analiza logs de un incidente: detecta anomalías, propone la causa probable, mide el impacto en el SLO y redacta el borrador del postmortem. Todo en el navegador.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23c9500a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Mismo sistema visual del portafolio: blanco, gris neutro, acento naranja accesible. */
+:root{color-scheme:light;--or:#c9500a;--or2:#fff1e8;--ink:#1c1c1e;--mut:#5b6472;--line:#e8e8ea;--bg:#fff;--soft:#f7f7f8;
+--red:#b42318;--redbg:#fee4e2;--amb:#92400e;--ambbg:#fef3c7;--grn:#15803d;--grnbg:#dcfce7;--blu:#1d4ed8;--blubg:#e6eefc;
+--series:#257de0;--band:#f1f2f4;--grid:#eceef1}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.5 Inter,system-ui,sans-serif}
+.app{display:grid;grid-template-columns:180px minmax(0,1fr);min-height:100vh}
+.side{border-right:1px solid var(--line);padding:14px 12px;position:sticky;top:0;height:100vh}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;margin:2px 4px 22px}
+.logo i{width:10px;height:10px;border-radius:3px;background:var(--or)}
+.grp{font-size:11px;letter-spacing:.08em;color:var(--mut);margin:0 4px 8px}
+.nav a{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:12.5px}
+.nav .sub{margin:2px 0 2px 14px;padding-left:8px;border-left:1px solid var(--line)}
+.nav .sub a{color:#4b5563;padding:6px 10px}
+.nav .sub a.on{background:var(--or);color:#fff;font-weight:500}
+.top{height:48px;border-bottom:1px solid var(--line);display:flex;justify-content:flex-end;align-items:center;padding:0 24px}
+.usr{display:flex;align-items:center;gap:8px;font-size:11.5px;line-height:1.2}
+.usr small{display:block;color:var(--mut);font-size:11px}
+.av{width:24px;height:24px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-size:10px;font-weight:600}
+.page{max-width:1000px;margin:0 auto;padding:20px 20px 60px}
+.crumb{font-size:11px;color:var(--mut);margin-bottom:14px}.crumb b{font-weight:400;color:var(--ink)}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1{font-size:20px;font-weight:600;margin:0}
+.sub2{color:var(--mut);font-size:12px;margin:4px 0 0;max-width:80ch}
+.btn{display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border-radius:7px;border:1px solid var(--or);background:var(--or);color:#fff;font:500 12px Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn:focus-visible,.nav a:focus-visible,.seg button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,svg:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:18px 0}
+.kpis.k4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpi{border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.kpi span{display:block;color:var(--mut);font-size:11px}.kpi b{font-size:20px;font-weight:500;line-height:1.2;font-variant-numeric:tabular-nums}
+.kpi small{display:block;color:var(--mut);font-size:11px}
+.card{border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.05);margin-bottom:16px;scroll-margin-top:12px}
+.card>header{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.card>header h2{font-size:12.5px;font-weight:600;margin:0}.card>header p{margin:2px 0 0;color:var(--mut);font-size:11px}
+.card.flash{animation:fl 1.2s ease-out}@keyframes fl{from{box-shadow:0 0 0 3px var(--or)}to{box-shadow:0 1px 3px rgba(0,0,0,.05)}}
+.pad{padding:16px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{text-align:left;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--mut);padding:8px 16px;text-transform:uppercase;white-space:nowrap}
+td{padding:9px 16px;border-top:1px solid var(--line);vertical-align:top}
+td.m,.m{font:500 11.5px "JetBrains Mono",monospace}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+td ul{margin:0;padding-left:16px}td li{margin:2px 0}
+.pill{display:inline-block;font-size:11px;font-weight:500;border-radius:99px;padding:2px 8px;white-space:nowrap}
+.p-red{background:var(--redbg);color:var(--red)}.p-amb{background:var(--ambbg);color:var(--amb)}.p-grn{background:var(--grnbg);color:var(--grn)}.p-blu{background:var(--blubg);color:var(--blu)}.p-gry{background:var(--soft);color:#374151}.p-or{background:var(--or2);color:#9a3d06}
+/* fuente de datos */
+.src{display:grid;gap:14px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:12px;max-width:260px}
+.seg button b{display:block;font-weight:600}.seg button span{color:var(--mut);font-size:11px}
+.seg button[aria-pressed="true"]{border-color:var(--or);background:var(--or2)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label.f{display:grid;gap:4px;font-size:11px;color:var(--mut)}
+input[type=number],select{font:13px Inter,sans-serif;border:1px solid var(--line);border-radius:7px;padding:6px 8px;width:110px;background:#fff;color:var(--ink)}
+textarea{width:100%;min-height:140px;font:11.5px/1.5 "JetBrains Mono",monospace;background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;resize:vertical}
+.note{font-size:12px;color:var(--mut)}
+.msg{padding:10px 12px;border-radius:8px;font-size:12px}
+.msg.err{background:var(--redbg);color:var(--red)}.msg.info{background:var(--soft);color:#374151}
+/* gráfica */
+.chart{position:relative;padding:8px 16px 12px;overflow-x:auto}
+.chart svg{display:block;width:100%;min-width:720px;height:auto;overflow:visible}
+.chart text{font:11px Inter,sans-serif;fill:var(--mut)}
+.chart .svc{fill:var(--ink);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:var(--mut);padding:0 16px 4px}
+.legend i{display:inline-block;width:14px;height:0;border-top:2px solid var(--series);vertical-align:middle;margin-right:5px}
+.legend i.dot{width:8px;height:8px;border:0;border-radius:50%;background:var(--red)}
+.legend i.band{width:14px;height:10px;border:0;background:var(--band)}
+.legend i.chg{width:0;height:12px;border:0;border-left:2px dashed var(--ink)}
+.legend i.alr{width:0;height:12px;border:0;border-left:2px dashed var(--or)}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.1);padding:8px 10px;font-size:11.5px;min-width:190px;z-index:2}
+.tip b{display:block;margin-bottom:4px}.tip div{display:flex;justify-content:space-between;gap:12px}.tip div span:last-child{font-variant-numeric:tabular-nums;font-weight:500}
+pre.pm{margin:0;white-space:pre-wrap;font:11.5px/1.55 "JetBrains Mono",monospace;background:var(--soft);padding:14px;border-radius:0 0 10px 10px;max-height:520px;overflow:auto}
+pre.ex{margin:0;white-space:pre-wrap;word-break:break-all;font:11.5px/1.55 "JetBrains Mono",monospace;background:var(--soft);padding:12px;border-radius:8px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+ol.actions{margin:0;padding-left:20px}ol.actions li{margin:6px 0}
+/* resumen */
+.lead2{margin:0;font-size:12.5px;max-width:80ch}
+.flow{list-style:none;counter-reset:fl;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.flow li{counter-increment:fl;position:relative;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--soft)}
+.flow li:not(:last-child)::after{content:"→";position:absolute;right:-17px;top:50%;transform:translateY(-50%);color:var(--or);font-weight:600}
+.flow b{display:block;font-size:12px}.flow b::before{content:counter(fl) ". ";color:var(--or)}
+.flow span{display:block;font-size:11.5px;color:var(--mut);margin-top:2px}
+.ficha td.c{width:180px;font-weight:500}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}
+.side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px 16px}.nav{display:flex;flex-wrap:wrap;gap:4px}.nav .sub{display:flex;flex-wrap:wrap;margin:0;padding:0;border:0}.logo{margin:0 0 6px}.grp{display:none}
+.kpis,.kpis.k4{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:minmax(0,1fr)}
+.flow li:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-19px;transform:none}}
+@media(prefers-reduced-motion:reduce){.card.flash{animation:none}}
+</style></head><body>
+<div class="app">
+<aside class="side" aria-label="Navegación">
+<div class="logo"><i></i>Asistente de incidentes</div>
+<div class="grp">OPERACIÓN</div>
+<nav class="nav"><div class="sub">
+ <a class="on" href="#resumen" data-view="resumen">Resumen</a>
+ <a href="#analizar" data-view="analizar">Analizar incidente</a>
+ <a href="#formato" data-view="formato">Formato de datos</a>
+</div></nav>
+<div class="grp" style="margin-top:22px">PORTAFOLIO</div>
+<nav class="nav"><a href="index.html">Volver al portafolio</a></nav>
+</aside>
+<div class="main">
+<div class="top"><div class="usr"><div class="av">DC</div><div>Duvan Carrillo<small>Autor</small></div></div></div>
+<div class="page">
+<div class="crumb">Asistente de incidentes › Operación › <b id="crumbEnd">Resumen</b></div>
+
+<!-- ================= RESUMEN ================= -->
+<section id="v-resumen">
+<div class="head"><div><h1>Resumen del proyecto</h1><p class="sub2">Herramienta para el equipo de SRE: lee los logs de un incidente y entrega qué pasó, cuándo, la causa probable, el impacto en el SLO y un borrador del postmortem.</p></div>
+<button class="btn" data-go="analizar">Analizar un incidente</button></div>
+<div class="kpis k4">
+ <div class="kpi"><span>Incidentes de ejemplo</span><b>2</b></div>
+ <div class="kpi"><span>Pruebas automatizadas</span><b>32</b></div>
+ <div class="kpi"><span>Dependencias externas</span><b>0</b></div>
+ <div class="kpi"><span>Logs enviados a terceros</span><b>Ninguno</b></div>
+</div>
+<div class="card"><header><div><h2>Qué problema resuelve</h2></div></header><div class="pad">
+<p class="lead2">Durante un incidente el equipo pierde los primeros minutos buscando en los logs de varios servicios qué falló primero y qué cambió. Después, el postmortem se escribe a mano y tarde. Esta herramienta hace ese primer análisis en segundos y deja un borrador con evidencia para que el equipo lo revise.</p></div></div>
+<div class="card"><header><div><h2>Cómo funciona</h2><p>La IA detecta lo anómalo; las conclusiones se muestran con su evidencia y una persona las confirma</p></div></header><div class="pad">
+<ol class="flow">
+ <li><b>Logs</b><span>JSON Lines o texto plano, de cualquier servicio.</span></li>
+ <li><b>Métricas por minuto</b><span>Tasa de error y latencia p95 por servicio.</span></li>
+ <li><b>Detección de anomalías</b><span>Modelo estadístico robusto que aprende lo normal de cada servicio.</span></li>
+ <li><b>Causa probable</b><span>Cruza el primer servicio afectado con los cambios recientes.</span></li>
+ <li><b>Postmortem</b><span>Impacto en el SLO, línea de tiempo y acciones sugeridas.</span></li>
+</ol></div></div>
+<div class="card"><header><div><h2>Ficha del proyecto</h2></div></header>
+<div class="tw"><table class="ficha"><tbody>
+<tr><td class="c">Mi aporte</td><td>Definí el problema, el flujo de análisis y las reglas para proponer la causa y las acciones. Revisé y probé el código.</td></tr>
+<tr><td class="c">Tecnologías</td><td>Detección de anomalías con z-score robusto (mediana y MAD) y agrupación de mensajes de error en patrones. JavaScript sin dependencias, Node.js para la CLI y las pruebas, GitHub Actions y GitHub Pages.</td></tr>
+<tr><td class="c">Cómo revisé el código</td><td>32 pruebas automatizadas, entre ellas: no inventa incidentes con tráfico normal, un error aislado no abre un incidente, una reversión posterior al inicio no se toma como causa y una fecha mal escrita no bloquea el análisis. El contenido de los logs se muestra siempre como texto, verificado con un log malicioso.</td></tr>
+<tr><td class="c">Estado</td><td>Producto funcional publicado: analiza los ejemplos o los logs que subas. Todavía no lo usa un equipo en producción.</td></tr>
+<tr><td class="c">Conexión con la operación</td><td>Hoy analiza logs exportados en un formato común. En producción, conectores llevarían a ese formato los logs (CloudWatch Logs), los despliegues y jobs (pipeline de CI/CD, EventBridge) y las alarmas, y la propia alarma dispararía el análisis para publicar el borrador en el canal del incidente. El motor no cambia: sólo se agregan conectores.</td></tr>
+<tr><td class="c">Privacidad</td><td>El análisis corre en tu navegador. Los logs que subas no salen de tu equipo.</td></tr>
+</tbody></table></div></div>
+<div class="acts"><button class="btn" data-go="analizar">Analizar un incidente</button><a class="btn ghost" id="repo" href="#" hidden>Ver código en GitHub</a></div>
+</section>
+
+<!-- ================= ANALIZAR ================= -->
+<section id="v-analizar" hidden>
+<div class="head"><div><h1>Analizar incidente</h1><p class="sub2">Elige un incidente de ejemplo o sube tus propios logs y pulsa «Analizar».</p></div></div>
+
+<div class="card" style="margin-top:18px"><header><div><h2>Datos del incidente</h2></div></header>
+<div class="pad src">
+ <div class="seg" role="group" aria-label="Fuente de datos">
+  <button type="button" data-src="despliegue" aria-pressed="true"><b>Despliegue defectuoso</b><span>payments-api agota el pool de conexiones</span></button>
+  <button type="button" data-src="job-batch" aria-pressed="false"><b>Job nocturno</b><span>un job satura la base de datos de pedidos</span></button>
+  <button type="button" data-src="propio" aria-pressed="false"><b>Mis logs</b><span>sube un archivo o pégalo</span></button>
+ </div>
+ <div id="own" hidden>
+  <div class="row" style="margin-bottom:10px"><label class="f">Archivo (.jsonl, .log o .txt)<input type="file" id="file" accept=".jsonl,.json,.log,.txt,text/plain"></label><span class="note">Formato en «Formato de datos».</span></div>
+  <textarea id="paste" spellcheck="false" aria-label="Logs pegados" placeholder='{"ts":"2026-11-28T14:00:00Z","service":"api","level":"ERROR","msg":"timeout","latency_ms":3000}'></textarea>
+ </div>
+ <div class="row">
+  <label class="f" for="slo">SLO de disponibilidad (%)<input type="number" id="slo" value="99.9" min="90" max="99.999" step="0.1"></label>
+  <label class="f" for="entry">Servicio de entrada<select id="entry"><option value="">Automático</option></select></label>
+  <button class="btn" id="run" type="button">Analizar</button>
+ </div>
+ <div id="srcMsg" class="msg info" hidden></div>
+</div></div>
+
+<div id="results" hidden>
+ <div class="kpis" id="kpis"></div>
+ <div class="card" id="chartCard"><header><div><h2>Tasa de error por servicio y minuto</h2><p>Hora UTC, misma escala de 0 a 100% en todos los servicios. Pasa el cursor o usa las flechas para ver cada minuto.</p></div></header>
+  <div class="legend"><span><i></i>Tasa de error</span><span><i class="dot"></i>Minuto anómalo</span><span><i class="band"></i>Ventana del incidente</span><span><i class="chg"></i>Cambio</span><span><i class="alr"></i>Alerta</span></div>
+  <div class="chart" id="chart"></div>
+ </div>
+ <div id="incidentBlocks"></div>
+</div>
+</section>
+
+<!-- ================= FORMATO ================= -->
+<section id="v-formato" hidden>
+<div class="head"><div><h1>Formato de datos</h1><p class="sub2">El asistente acepta dos formatos. Las líneas que no entiende se ignoran y se informan.</p></div></div>
+<div class="card" style="margin-top:18px"><header><div><h2>JSON Lines (un objeto por línea)</h2></div></header>
+<div class="tw"><table><thead><tr><th>Campo</th><th>Obligatorio</th><th>Descripción</th></tr></thead><tbody>
+<tr><td class="m">ts</td><td>Sí</td><td>Fecha y hora ISO 8601, por ejemplo 2026-11-28T14:05:00Z, o epoch en segundos o milisegundos. Sin zona horaria se toma como UTC.</td></tr>
+<tr><td class="m">service</td><td>Sí</td><td>Nombre del servicio que emite el log.</td></tr>
+<tr><td class="m">level</td><td>No</td><td>INFO, WARN, ERROR o FATAL. ERROR y FATAL cuentan como error.</td></tr>
+<tr><td class="m">msg</td><td>No</td><td>Mensaje del log. Se agrupa en patrones.</td></tr>
+<tr><td class="m">status</td><td>No</td><td>Código HTTP. 500 o más cuenta como error.</td></tr>
+<tr><td class="m">latency_ms</td><td>No</td><td>Latencia en milisegundos.</td></tr>
+<tr><td class="m">kind</td><td>No</td><td><span class="m">change</span> para despliegues, jobs o cambios de configuración (con <span class="m">type</span>: deploy, job, config); <span class="m">alert</span> para alertas (con <span class="m">name</span> y <span class="m">state</span>: firing, resolved u ok).</td></tr>
+</tbody></table></div>
+<div class="pad"><pre class="ex">{"ts":"2026-11-28T14:05:00Z","kind":"change","service":"payments-api","type":"deploy","msg":"Despliegue v2.14.0"}
+{"ts":"2026-11-28T14:08:12Z","service":"payments-api","level":"ERROR","msg":"DB connection pool exhausted","status":500,"latency_ms":3010}
+{"ts":"2026-11-28T14:16:15Z","kind":"alert","service":"checkout","name":"CheckoutErrorRateHigh","state":"firing"}</pre></div></div>
+<div class="card"><header><div><h2>Texto plano</h2><p>&lt;fecha&gt; &lt;NIVEL&gt; &lt;servicio&gt; &lt;mensaje&gt;. CHANGE va seguido del tipo (deploy, job, config…) y ALERT del estado (firing, resolved, ok)</p></div></header>
+<div class="pad"><pre class="ex">2026-11-28T14:05:00Z CHANGE payments-api deploy Despliegue v2.14.0
+2026-11-28T14:08:12Z ERROR payments-api DB connection pool exhausted status=500 latency=3010ms
+2026-11-28T14:16:15Z ALERT checkout firing CheckoutErrorRateHigh</pre></div></div>
+<div class="card"><header><div><h2>Logs de ejemplo</h2><p>Descárgalos para ver el formato completo o para probar la herramienta de línea de comandos</p></div></header>
+<div class="pad acts"><button class="btn ghost" data-dl="despliegue">despliegue.jsonl</button><button class="btn ghost" data-dl="job-batch">job-batch.jsonl</button></div></div>
+</section>
+
+</div></div></div>
+
+<script src="samples.js"></script>
+<script src="engine.js"></script>
+<script>
+{
+const E = window.IncidentEngine, SAMPLES = window.SAMPLES || {};
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const hhmm = (t) => new Date(t).toISOString().slice(11, 16);
+const pct = (x, d = 1) => (x * 100).toFixed(d).replace(".", ",") + "%";
+const mins = (ms) => Math.round(ms / 60000);
+const MAX_BYTES = 15 * 1024 * 1024;
+
+// ---------- navegación ----------
+const VIEWS = { resumen: "Resumen", analizar: "Analizar incidente", formato: "Formato de datos" };
+function show(v, push) {
+  if (!VIEWS[v]) v = "resumen";
+  for (const k of Object.keys(VIEWS)) $("v-" + k).hidden = k !== v;
+  $("crumbEnd").textContent = VIEWS[v];
+  document.querySelectorAll("[data-view]").forEach((a) => a.classList.toggle("on", a.dataset.view === v));
+  if (push && location.hash !== "#" + v) history.replaceState(null, "", "#" + v);
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll("[data-view]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); show(a.dataset.view, true); }));
+document.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => show(b.dataset.go, true)));
+addEventListener("hashchange", () => show(location.hash.slice(1)));
+
+// ---------- fuente de datos ----------
+let source = "despliegue", ownText = "";
+document.querySelectorAll("[data-src]").forEach((b) => b.addEventListener("click", () => {
+  source = b.dataset.src;
+  document.querySelectorAll("[data-src]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  $("own").hidden = source !== "propio";
+  $("srcMsg").hidden = true;
+  $("results").hidden = true;
+}));
+$("file").addEventListener("change", () => {
+  const f = $("file").files[0];
+  if (!f) return;
+  if (f.size > MAX_BYTES) { note(`El archivo pesa ${(f.size / 1048576).toFixed(1)} MB; el máximo es 15 MB.`, true); $("file").value = ""; return; }
+  const rd = new FileReader();
+  rd.onload = () => { ownText = String(rd.result); $("paste").value = ""; note(`Archivo cargado: ${f.name}. Pulsa «Analizar».`); };
+  rd.onerror = () => note("No se pudo leer el archivo. Prueba de nuevo o pega el contenido.", true);
+  rd.readAsText(f);
+});
+$("paste").addEventListener("input", () => { ownText = ""; });
+function note(text, err) { const m = $("srcMsg"); m.textContent = text; m.className = "msg " + (err ? "err" : "info"); m.hidden = false; }
+function currentText() {
+  if (source === "propio") return $("paste").value.trim() ? $("paste").value : ownText;
+  return SAMPLES[source] ? SAMPLES[source].text : "";
+}
+
+// ---------- análisis ----------
+let lastRes = null, lastKey = "";
+$("run").addEventListener("click", () => {
+  const text = currentText();
+  if (!text.trim()) { note("No hay logs para analizar: sube un archivo o pega el contenido.", true); return; }
+  const slo = Number($("slo").value);
+  if (!(slo >= 90 && slo < 100)) { note("El SLO debe estar entre 90 y 99,999, por ejemplo 99,9.", true); return; }
+  const btn = $("run"); btn.disabled = true; btn.textContent = "Analizando…";
+  setTimeout(() => {
+    try {
+      const parsed = E.parse(text);
+      const key = source + "|" + text.length + "|" + text.slice(0, 200) + "|" + text.slice(-200);
+      if (key !== lastKey) fillEntry(parsed);
+      lastKey = key;
+      const res = E.analyze(parsed, { sloTarget: slo / 100, entryService: $("entry").value || null });
+      if (!res.ok) { note(res.reason, true); $("results").hidden = true; return; }
+      const inv = parsed.invalid.length;
+      note(`${res.counts.records.toLocaleString("es-CO")} registros de ${res.services.length} servicios, ${res.counts.changes} cambios y ${res.counts.alerts} alertas.` + (inv ? ` Se ignoraron ${inv} líneas que no se pudieron leer (por ejemplo la ${parsed.invalid[0]}).` : ""));
+      lastRes = res;
+      render(res);
+      $("results").hidden = false;
+      const c = $("kpis");
+      c.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      const card = $("chartCard"); card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
+    } catch (e) {
+      note(e.message || "No se pudieron analizar los logs.", true);
+    } finally { btn.disabled = false; btn.textContent = "Analizar"; }
+  }, 250);
+});
+function fillEntry(parsed) {
+  const sel = $("entry"), counts = new Map();
+  for (const r of parsed.records) counts.set(r.service, (counts.get(r.service) || 0) + 1);
+  sel.innerHTML = '<option value="">Automático</option>' + [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a)).map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+}
+
+// ---------- render ----------
+function kpi(label, value, sub) { return `<div class="kpi"><span>${esc(label)}</span><b>${esc(value)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</div>`; }
+function render(res) {
+  const I = res.incident;
+  if (!I) {
+    $("kpis").innerHTML = kpi("Registros analizados", res.counts.records.toLocaleString("es-CO")) + kpi("Servicios", res.services.length) + kpi("Incidente", "No detectado");
+    $("incidentBlocks").innerHTML = `<div class="card"><div class="pad"><p class="lead2"><b>No se detectaron anomalías.</b> Las tasas de error y la latencia de todos los servicios se mantienen dentro de su comportamiento normal en este periodo.</p><p class="note" style="margin:8px 0 0">${esc(res.hint)}</p></div></div>`;
+    drawChart(res);
+    return;
+  }
+  const d = I.detection;
+  $("kpis").innerHTML =
+    kpi("Duración", mins(d.duration) + " min", `${hhmm(I.start)}–${hhmm(I.end)} UTC`) +
+    kpi("Tiempo de detección", d.mttd == null ? "Sin alerta" : mins(d.mttd) + " min", d.mttd == null ? "ninguna alerta se disparó" : "hasta la primera alerta") +
+    kpi("Servicios afectados", I.affected.length, `primero: ${I.affected[0].service}`) +
+    kpi(`Errores en ${res.entry}`, pct(I.slo.errorRate), `${I.slo.badRequests} de ${I.slo.requests} solicitudes`) +
+    kpi("Presupuesto de error", I.slo.budgetUsed == null ? "—" : pct(I.slo.budgetUsed), `consumido, SLO ${String((I.slo.target * 100).toFixed(2)).replace(/\.?0+$/, "").replace(".", ",")}% a 30 días`);
+  drawChart(res);
+
+  const conf = { Alta: "p-red", Media: "p-amb", Baja: "p-gry" };
+  const hyp = I.hypotheses.map((h) => `<tr><td><b>${esc(h.title)}</b><div class="note">${h.kind === "change" ? "Cambio" : "Servicio"} · ${hhmm(h.t)} UTC</div></td><td><span class="pill ${conf[h.confidence]}">${h.confidence}</span></td><td><ul>${h.evidence.map((e) => `<li>${esc(e)}</li>`).join("")}</ul></td></tr>`).join("");
+  const kindPill = { cambio: "p-gry", alerta: "p-or", "anomalía": "p-red", "recuperación": "p-grn" };
+  const tl = I.timeline.map((e) => `<tr><td class="m num">${hhmm(e.t)}</td><td><span class="pill ${kindPill[e.kind] || "p-gry"}">${esc(e.kind[0].toUpperCase() + e.kind.slice(1))}</span></td><td>${esc(e.text)}</td></tr>`).join("");
+  const aff = I.affected.map((a) => `<tr><td><b>${esc(a.service)}</b></td><td class="m num">${hhmm(a.first)}</td><td class="num">${a.minutes}</td><td>${esc(a.signal.join(" y "))}</td><td class="num">${a.errors} de ${a.total}</td></tr>`).join("");
+  const pats = I.patterns.map((p) => `<tr><td>${esc(p.service)}</td><td class="m">${esc(p.template)}</td><td class="num">${p.count}</td><td>${p.isNew ? '<span class="pill p-red">Nuevo</span>' : '<span class="pill p-gry">Ya existía</span>'}</td></tr>`).join("");
+  $("incidentBlocks").innerHTML = (I.otherWindows > 0 ? `<div class="msg info" style="margin-bottom:16px">Los datos muestran ${I.otherWindows} periodo(s) anómalo(s) más. Este análisis cubre el más largo; para analizar otro, usa un archivo con ese periodo y al menos una hora de tráfico normal antes.</div>` : "") + `
+  <div class="card"><header><div><h2>Causa probable</h2><p>Hipótesis ordenadas por evidencia. Confírmalas con el equipo antes de cerrar el postmortem.</p></div></header>
+   <div class="tw"><table><thead><tr><th>Hipótesis</th><th>Confianza</th><th>Evidencia</th></tr></thead><tbody>${hyp}</tbody></table></div></div>
+  <div class="card"><header><div><h2>Línea de tiempo</h2><p>Hora UTC</p></div></header>
+   <div class="tw"><table><thead><tr><th>Hora</th><th>Tipo</th><th>Evento</th></tr></thead><tbody>${tl}</tbody></table></div></div>
+  <div class="card"><header><div><h2>Servicios afectados</h2><p>En orden de aparición de la anomalía</p></div></header>
+   <div class="tw"><table><thead><tr><th>Servicio</th><th>Inicio</th><th>Minutos anómalos</th><th>Señal</th><th>Errores</th></tr></thead><tbody>${aff}</tbody></table></div></div>
+  <div class="card"><header><div><h2>Patrones de error</h2><p>Mensajes agrupados: los números e identificadores se reemplazan por &lt;n&gt;, &lt;id&gt;, &lt;ip&gt;</p></div></header>
+   <div class="tw"><table><thead><tr><th>Servicio</th><th>Patrón</th><th>Veces</th><th>Antes del incidente</th></tr></thead><tbody>${pats || '<tr><td colspan="4" class="note">Sin patrones de error repetidos.</td></tr>'}</tbody></table></div></div>
+  <div class="card"><header><div><h2>Acciones sugeridas</h2></div></header><div class="pad"><ol class="actions">${I.actions.map((a) => `<li>${esc(a)}</li>`).join("")}</ol></div></div>
+  <div class="card"><header><div><h2>Borrador de postmortem</h2><p>Markdown listo para pegar en la wiki o en el ticket</p></div>
+   <div class="acts"><button class="btn ghost" id="copyPm" type="button">Copiar</button><button class="btn" id="dlPm" type="button">Descargar .md</button></div></header>
+   <pre class="pm" id="pm"></pre></div>`;
+  const md = E.postmortem(res);
+  $("pm").textContent = md;
+  $("copyPm").addEventListener("click", async () => {
+    const b = $("copyPm");
+    try { await navigator.clipboard.writeText(md); b.textContent = "Copiado"; }
+    catch { const r = document.createRange(); r.selectNodeContents($("pm")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Texto seleccionado: usa Ctrl+C"; }
+    setTimeout(() => (b.textContent = "Copiar"), 2500);
+  });
+  $("dlPm").addEventListener("click", () => download(`postmortem-${new Date(I.start).toISOString().slice(0, 10)}.md`, md, "text/markdown"));
+}
+
+// ---------- gráfica: pequeños múltiplos, una fila por servicio, misma escala 0–100 % ----------
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function drawChart(res) {
+  const box = $("chart"); box.textContent = "";
+  const services = res.services, n = res.n, I = res.incident;
+  const W = 900, L = 128, R = 16, PH = 54, GAP = 24, TOP = 22, AX = 24;
+  const H = TOP + services.length * (PH + GAP) + AX;
+  const x = (i) => L + (i / Math.max(1, n - 1)) * (W - L - R);
+  const xt = (t) => x((t - res.t0) / 60000);
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", tabindex: "0", "aria-label": "Tasa de error por servicio y minuto" }, box);
+  if (I) {
+    el("rect", { x: xt(I.start), y: TOP - 6, width: Math.max(2, xt(I.end) - xt(I.start)), height: services.length * (PH + GAP), fill: "var(--band)" }, svg);
+    const tx = el("text", { x: xt(I.start) + 4, y: TOP - 10 }, svg); tx.textContent = "Incidente";
+  }
+  services.forEach((s, k) => {
+    const y0 = TOP + k * (PH + GAP), yb = y0 + PH;
+    const y = (v) => yb - v * PH;
+    el("line", { x1: L, x2: W - R, y1: yb, y2: yb, stroke: "var(--grid)" }, svg);
+    el("line", { x1: L, x2: W - R, y1: y0, y2: y0, stroke: "var(--grid)", "stroke-dasharray": "2 3" }, svg);
+    const name = el("text", { x: 0, y: y0 + 14, class: "svc" }, svg); name.textContent = s.length > 18 ? s.slice(0, 17) + "…" : s;
+    const t100 = el("text", { x: L - 8, y: y0 + 4, "text-anchor": "end" }, svg); t100.textContent = "100%";
+    const t0 = el("text", { x: L - 8, y: yb + 3, "text-anchor": "end" }, svg); t0.textContent = "0%";
+    let d = "", pen = false;
+    res.series[s].forEach((b, i) => {
+      if (b.rate == null) { pen = false; return; }
+      d += (pen ? "L" : "M") + x(i).toFixed(1) + " " + y(b.rate).toFixed(1); pen = true;
+    });
+    el("path", { d, fill: "none", stroke: "var(--series)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    res.anomalies[s].forEach((a, i) => { if (a) el("circle", { cx: x(i), cy: y(res.series[s][i].rate ?? 0), r: 3.5, fill: "var(--red)", stroke: "#fff", "stroke-width": 1.5 }, svg); });
+  });
+  const yEnd = TOP + services.length * (PH + GAP) - GAP;
+  const marks = [...res.changes.map((c) => ({ t: c.t, color: "var(--ink)", label: c.msg || c.type })), ...res.alerts.map((a) => ({ t: a.t, color: "var(--or)", label: "" }))];
+  for (const m of marks) {
+    if (m.t < res.t0 || m.t > res.t0 + (n - 1) * 60000) continue;
+    el("line", { x1: xt(m.t), x2: xt(m.t), y1: TOP - 6, y2: yEnd, stroke: m.color, "stroke-width": 1.5, "stroke-dasharray": "4 3" }, svg);
+  }
+  // eje X: cada 15 min
+  const first = Math.ceil(res.t0 / 900000) * 900000;
+  for (let t = first; t <= res.t0 + (n - 1) * 60000; t += 900000) {
+    const tx = el("text", { x: xt(t), y: H - 6, "text-anchor": "middle" }, svg); tx.textContent = hhmm(t);
+  }
+  // crosshair + tooltip
+  const cross = el("line", { y1: TOP - 6, y2: yEnd, stroke: "var(--ink)", "stroke-width": 1, visibility: "hidden" }, svg);
+  const tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; box.appendChild(tip);
+  let cur = -1;
+  function at(i) {
+    i = Math.max(0, Math.min(n - 1, i)); cur = i;
+    const t = res.t0 + i * 60000;
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    tip.textContent = "";
+    const h = document.createElement("b"); h.textContent = hhmm(t) + " UTC"; tip.appendChild(h);
+    for (const s of services) {
+      const b = res.series[s][i]; const row = document.createElement("div");
+      const a = document.createElement("span"); a.textContent = s + (res.anomalies[s][i] ? " · anómalo" : "");
+      const v = document.createElement("span"); v.textContent = b.rate == null ? "sin datos" : `${pct(b.rate, 0)}${b.p95 != null ? " · p95 " + Math.round(b.p95) + " ms" : ""}`;
+      row.append(a, v); tip.appendChild(row);
+    }
+    for (const c of res.changes) if (Math.floor(c.t / 60000) * 60000 === t) { const r = document.createElement("div"); r.textContent = "Cambio: " + (c.msg || c.type); tip.appendChild(r); }
+    tip.hidden = false;
+    const rect = svg.getBoundingClientRect(), px = (x(i) / W) * rect.width;
+    tip.style.left = Math.min(Math.max(8, px + 24), box.clientWidth - tip.offsetWidth - 8) + "px";
+    tip.style.top = "36px";
+  }
+  function hide() { cross.setAttribute("visibility", "hidden"); tip.hidden = true; }
+  svg.addEventListener("pointermove", (e) => {
+    const rect = svg.getBoundingClientRect(), vx = ((e.clientX - rect.left) / rect.width) * W;
+    if (vx < L) return hide();
+    at(Math.round(((vx - L) / (W - L - R)) * (n - 1)));
+  });
+  svg.addEventListener("pointerleave", hide);
+  svg.addEventListener("focus", () => at(cur < 0 ? (I ? Math.round((I.start - res.t0) / 60000) : 0) : cur));
+  svg.addEventListener("blur", hide);
+  svg.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); at(cur + (e.key === "ArrowRight" ? 1 : -1)); }
+    if (e.key === "Escape") hide();
+  });
+}
+
+// ---------- descargas ----------
+function download(name, text, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+document.querySelectorAll("[data-dl]").forEach((b) => b.addEventListener("click", () => download(b.dataset.dl + ".jsonl", SAMPLES[b.dataset.dl].text, "application/x-ndjson")));
+
+// ---------- enlace al repositorio (se detecta solo en GitHub Pages) ----------
+const REPO_URL = (() => { const m = location.hostname.match(/^([^.]+)\.github\.io$/), seg = location.pathname.split("/")[1]; return m && seg ? "https://github.com/" + m[1] + "/" + seg : ""; })();
+if (REPO_URL) { $("repo").href = REPO_URL; $("repo").hidden = false; }
+
+show(location.hash.slice(1) || "resumen");
+}
+</script>
+</body></html>

@@ -1,0 +1,24 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Los ejemplos coinciden con el generador
+        run: |
+          node scripts/generate-samples.js
+          git diff --exit-code -- samples docs/samples.js
+      - name: Pruebas
+        run: npm test

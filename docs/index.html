@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duvan Carrillo · Portafolio</title>
+<meta name="description" content="Director de Transformación Digital y Tecnología. Arquitectura cloud en AWS, DevSecOps, continuidad, datos e IA aplicada. Proyecto destacado: asistente de incidentes con IA."><meta name="theme-color" content="#c9500a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23c9500a'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--or:#c9500a;--or2:#fff1e8;--ink:#1c1c1e;--mut:#5b6472;--line:#e8e8ea;--bg:#fff;--soft:#f7f7f8}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.5 Inter,system-ui,sans-serif}
+.app{display:grid;grid-template-columns:168px minmax(0,1fr);min-height:100vh}
+.side{border-right:1px solid var(--line);padding:14px 12px;position:sticky;top:0;height:100vh}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;margin:2px 4px 22px}
+.logo i{width:22px;height:22px;border-radius:6px;background:var(--or);color:#fff;display:grid;place-items:center;font:600 10px Inter;font-style:normal}
+.grp{font-size:11px;letter-spacing:.08em;color:var(--mut);margin:0 4px 8px}
+.nav a{display:block;padding:7px 10px;border-radius:8px;color:#4b5563;text-decoration:none;font-size:12.5px}
+.nav a:hover,.nav a.on{background:var(--or);color:#fff}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.top{height:48px;border-bottom:1px solid var(--line);display:flex;justify-content:flex-end;align-items:center;padding:0 24px}
+.usr{display:flex;align-items:center;gap:8px;font-size:11.5px;line-height:1.2}
+.usr small{display:block;color:var(--mut);font-size:11px}
+.av{width:24px;height:24px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:600}
+.page{max-width:900px;margin:0 auto;padding:20px 20px 60px}
+.crumb{font-size:11px;color:var(--mut);margin-bottom:14px}.crumb b{font-weight:400;color:var(--ink)}
+h1{font-size:20px;font-weight:600;margin:0}
+.sub2{color:var(--mut);font-size:11.5px;margin:4px 0 0;max-width:75ch}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border-radius:7px;border:1px solid var(--or);background:var(--or);color:#fff;font:500 11.5px Inter,sans-serif;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.kpi{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.ic{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:none}
+.kpi span{display:block;color:var(--mut);font-size:11px}.kpi b{font-size:20px;font-weight:500;line-height:1.15}
+.card{border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.05);margin-bottom:16px;scroll-margin-top:16px}
+.card>header{padding:12px 16px;border-bottom:1px solid var(--line)}
+.card>header h2{font-size:12.5px;font-weight:600;margin:0}.card>header p{margin:2px 0 0;color:var(--mut);font-size:11px}
+.pad{padding:16px}
+.feat{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}
+.feat p{margin:0 0 12px;font-size:12px}.feat h3{font-size:12px;margin:0 0 6px}
+.feat ul{margin:0;padding-left:18px;font-size:11.5px;color:#374151}.feat li{margin:4px 0}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:11.5px}
+th{text-align:left;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--mut);padding:8px 16px;text-transform:uppercase}
+td{padding:9px 16px;border-top:1px solid var(--line);vertical-align:top}
+td.c{width:150px;font-weight:500}
+.pill{display:inline-block;font-size:11px;font-weight:500;border-radius:99px;padding:2px 8px;background:var(--or2);color:#b24a0b;margin-left:6px;white-space:nowrap}
+.cap td.c{width:200px}.res td.c{width:52%;font-weight:500}.prod td.c{width:190px;font-weight:500}.ficha td.c{width:170px;font-weight:500}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.two .card{margin:0}.pr ul{margin:0;padding-left:18px;font-size:12px;color:#374151}.pr li{margin:5px 0}.chips{display:flex;flex-wrap:wrap;gap:8px}.note{font-size:12px;color:var(--mut)}.chips span{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:11.5px;background:var(--soft)}
+@media print{.side,.top,.acts{display:none}.app{display:block}.card{break-inside:avoid;box-shadow:none}.page{max-width:none}}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px 16px}.nav{display:flex;flex-wrap:wrap;gap:4px}.nav .sub{display:flex;margin:0;padding:0;border:0}.logo{margin:0 0 6px}.grp{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.feat,.two{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div class="app">
+<aside class="side"><div class="logo">Portafolio</div>
+<div class="grp">PERFIL</div>
+<nav class="nav" aria-label="Secciones"><a class="on" href="#perfil">Resumen</a><a href="#resultados">Resultados</a><a href="#capacidades">Capacidades</a><a href="#proyecto">Proyecto destacado</a><a href="#producto">Problemas de producto</a><a href="#casos">Casos liderados</a><a href="#trayectoria">Trayectoria</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav></aside>
+<div class="main">
+<div class="top"><div class="usr"><div class="av">DC</div><div>Duvan Carrillo<small>Bogotá</small></div></div></div>
+<div class="page" id="perfil">
+<div class="crumb">Portafolio › Perfil › <b>Resumen</b></div>
+<div class="head"><div><h1>José Willy Duvan Carrillo</h1>
+<p class="sub2"><b style="color:var(--ink);font-weight:500">Director de Transformación Digital y Tecnología.</b> Líder de tecnología con 14 años en telecomunicaciones, servicios financieros y seguros. Hoy dirijo un equipo de 46 personas en Desarrollo de Software, Infraestructura, Datos/BI, IA y Proyectos en Grupo Seisa, reportando directamente al CEO. Mi foco: arquitectura cloud, continuidad, seguridad desde el diseño e IA aplicada a la operación.</p></div></div>
+
+<div class="kpis">
+ <div class="kpi"><span>Personas a cargo</span><b>46</b></div>
+ <div class="kpi"><span>Disponibilidad, plataformas de 7M+ usuarios</span><b>99,8%</b></div>
+ <div class="kpi"><span>Detección de incidentes</span><b>45 → 8 min</b></div>
+ <div class="kpi"><span>Ahorro anual del portafolio</span><b>~USD 115K</b></div>
+</div>
+
+<div class="card res" id="resultados"><header><h2>Resultados medibles</h2><p>Cifras de mi trayectoria reciente</p></header>
+<div class="tw"><table><thead><tr><th>Resultado</th><th>Dónde</th></tr></thead><tbody>
+<tr><td class="c">99,8% de disponibilidad y cero penalidades de SLA</td><td>Plataformas de producción con más de 7M de usuarios activos, WOM (2022–2024)</td></tr>
+<tr><td class="c">Detección de incidentes de 45 a 8 minutos, sin caídas mayores</td><td>Rediseño de BCP/DRP en WOM</td></tr>
+<tr><td class="c">MTTR 60% menor y 99,8% de disponibilidad</td><td>Migración de sistemas heredados a AWS cloud-native, Grupo Seisa</td></tr>
+<tr><td class="c">Auditorías externas ISO 27001, PCI DSS y GDPR sin hallazgos críticos</td><td>WOM</td></tr>
+<tr><td class="c">20% de ahorro en el portafolio (~USD 115K al año)</td><td>Roadmap tecnológico 2024–2028 de 22 iniciativas, aprobado por el Comité Ejecutivo</td></tr>
+<tr><td class="c">15% menos en costos de infraestructura</td><td>Consolidación de proveedores, WOM</td></tr>
+<tr><td class="c">35% menos tiempo de entrega de software</td><td>Scrum/Kanban y gobierno del SDLC, Grupo Seisa</td></tr>
+<tr><td class="c">Capacidad equivalente a 10 FTE liberada y ciclos operativos 40% más cortos</td><td>RPA en back-office</td></tr>
+<tr><td class="c">35% menos interrupciones operativas durante 8 trimestres seguidos</td><td>Rediseño ITIL y monitoreo proactivo, WOM (2020–2021)</td></tr>
+<tr><td class="c">12 proyectos entregados a tiempo, en alcance y presupuesto (más de USD 480K)</td><td>Avantel y Grupo Seisa</td></tr>
+</tbody></table></div></div>
+
+<div class="card cap" id="capacidades"><header><h2>Capacidades y evidencia</h2><p>Lo que sé hacer y dónde lo he demostrado</p></header>
+<div class="tw"><table><thead><tr><th>Capacidad</th><th>Evidencia</th></tr></thead><tbody>
+<tr><td class="c">Arquitectura cloud</td><td>Landing zone multicuenta en AWS para ASISYA, presentada a nivel C junto con el roadmap DevSecOps.</td></tr>
+<tr><td class="c">Seguridad y cumplimiento</td><td>Auditorías externas ISO 27001, PCI DSS y GDPR sin hallazgos críticos; evaluación de calidad de software bajo ISO/IEC 25010; programa de gobierno de datos.</td></tr>
+<tr><td class="c">Confiabilidad y operación</td><td>NOC, Plan de Continuidad de Negocio y Production Readiness Framework.</td></tr>
+<tr><td class="c">Disponibilidad e incidentes</td><td>Objetivos de disponibilidad, runbooks automatizados (respuesta a incidentes 40% más rápida), BCP/DRP y migraciones sin impacto para usuarios con plan de reversión.</td></tr>
+<tr><td class="c">Costos y presupuesto (FinOps)</td><td>Modelos de costo y presupuestos tecnológicos, análisis de costos para un RFP y casos de inversión ante el Comité Ejecutivo.</td></tr>
+<tr><td class="c">Datos</td><td>Plataforma analítica open source y DWH en operación con integración continua de fuentes.</td></tr>
+<tr><td class="c">IA aplicada</td><td>LLM y RAG en la operación, chatbot por WhatsApp, cinco agentes de revisión de código y el asistente de incidentes.</td></tr>
+<tr><td class="c">Liderazgo</td><td>46 personas en cinco áreas, reporte directo al CEO, creación de la PMO y presentación de decisiones técnicas ante comités y nivel C.</td></tr>
+</tbody></table></div></div>
+
+<div class="two" style="margin-bottom:16px">
+<div class="card pr"><header><h2>Cómo trabajo</h2><p>Principios que se ven en el proyecto destacado</p></header><div class="pad"><ul>
+<li>La IA señala lo anómalo; cada conclusión trae su evidencia.</li>
+<li>La automatización propone y una persona aprueba.</li>
+<li>Todo control deja evidencia que sirva para una auditoría.</li>
+<li>Disponibilidad y tiempos de recuperación se miden y se reportan.</li>
+<li>Decisiones de arquitectura explicadas en términos técnicos y de negocio.</li></ul></div></div>
+<div class="card"><header><h2>Tecnologías</h2><p>Con las que he trabajado en los casos de arriba</p></header><div class="pad chips"><span>AWS</span><span>GitHub Actions</span><span>JavaScript</span><span>PostgreSQL</span><span>Claude Code</span><span>Superset</span><span>dbt</span><span>Airflow</span><span>Keycloak</span><span>MinIO</span></div></div>
+</div>
+
+<div class="card" id="proyecto"><header><h2>Proyecto destacado: asistente de incidentes con IA</h2><p>Producto funcional publicado</p></header>
+<div class="pad feat"><div>
+  <p>Lee los logs de un incidente y en segundos entrega qué falló primero, la causa probable, el impacto en el SLO y un borrador del postmortem. Funciona con los ejemplos incluidos o con los logs que subas.</p>
+  <div class="acts"><a class="btn" id="demo" href="demo.html#analizar">Probar el asistente</a><a class="btn ghost" id="repo" href="#" hidden>Ver código</a></div></div>
+<div><h3>Decisiones de diseño</h3><ul>
+  <li>Detección de anomalías con un modelo estadístico robusto que aprende lo normal de cada servicio.</li>
+  <li>Cada conclusión muestra su evidencia; una persona la confirma antes de cerrar el postmortem.</li>
+  <li>Mide el impacto con el presupuesto de error del SLO y el tiempo de detección.</li>
+  <li>Todo corre en el navegador: los logs no salen del equipo de quien lo usa.</li></ul></div></div>
+<div class="tw" style="border-top:1px solid var(--line)"><table class="ficha"><tbody>
+<tr><td class="c">Problema</td><td>Durante un incidente el equipo pierde los primeros minutos buscando en los logs de varios servicios qué falló primero y qué cambió, y el postmortem se escribe a mano y tarde.</td></tr>
+<tr><td class="c">Mi aporte</td><td>Definí el problema, el flujo de análisis y las reglas para proponer la causa y las acciones. Revisé y probé el código.</td></tr>
+<tr><td class="c">Tecnologías</td><td>Detección de anomalías con z-score robusto (mediana y MAD) y agrupación de errores en patrones. JavaScript sin dependencias, Node.js, GitHub Actions y GitHub Pages.</td></tr>
+<tr><td class="c">Cómo revisé el código</td><td>32 pruebas automatizadas: no inventa incidentes con tráfico normal, un error aislado no abre un incidente y una reversión posterior al inicio no se toma como causa. Los logs se muestran siempre como texto, verificado con un log malicioso.</td></tr>
+<tr><td class="c">Hasta dónde llegó</td><td>Producto funcional publicado, con herramienta de línea de comandos e integración continua. Todavía no lo usa un equipo en producción.</td></tr>
+</tbody></table></div></div>
+
+
+<div class="card prod" id="producto"><header><h2>Problemas de producto que he resuelto</h2><p>Qué problema era, qué hice yo y qué cambió</p></header>
+<div class="tw"><table><thead><tr><th>Caso</th><th>Problema</th><th>Mi participación</th><th>Resultado</th></tr></thead><tbody>
+<tr><td class="c">Production Readiness Framework</td><td>Salidas a producción sin un criterio común de calidad y estabilidad.</td><td>Creé el framework y el NOC/PMO que controlan los go-lives.</td><td>Todo producto nuevo debe pasar el checklist antes de desplegarse.</td></tr>
+<tr><td class="c">PeritoYA</td><td>Inspecciones presenciales de vehículos con pasos en sitio.</td><td>Lideré el módulo de inspección virtual y su rediseño como PWA con modo offline.</td><td>Elimina pasos de inspección en sitio.</td></tr>
+<tr><td class="c">RPA en back-office</td><td>Tareas repetitivas que consumían capacidad del equipo.</td><td>Lideré la automatización de procesos de back-office.</td><td>Capacidad equivalente a 10 FTE liberada y ciclos 40% más cortos.</td></tr>
+<tr><td class="c">Asistente de incidentes con IA</td><td>Diagnóstico lento al inicio de un incidente y postmortems escritos a mano.</td><td>Definí el flujo de análisis y las reglas, y revisé y probé el código.</td><td>Producto funcional con 32 pruebas automatizadas.</td></tr>
+</tbody></table></div></div>
+
+<div class="card" id="casos"><header><h2>Casos liderados</h2><p>Por capa de plataforma</p></header>
+<div class="tw"><table><thead><tr><th>Capa</th><th>Caso</th></tr></thead><tbody>
+<tr><td class="c">Cloud y seguridad</td><td>Arquitectura empresarial para ASISYA: landing zone multicuenta en AWS y roadmap DevSecOps <span class="pill">Presentada a nivel C</span></td></tr>
+<tr><td class="c"></td><td>Evaluación de calidad de software bajo ISO/IEC 25010</td></tr>
+<tr><td class="c"></td><td>Cinco agentes de revisión de código con Claude Code para el equipo de desarrollo</td></tr>
+<tr><td class="c">Confiabilidad y operación</td><td>Plan de Continuidad de Negocio (PCN)</td></tr>
+<tr><td class="c"></td><td>Production Readiness Framework: criterios para que un sistema pase a producción</td></tr>
+<tr><td class="c"></td><td>Creación del NOC y la PMO de ASISYA</td></tr>
+<tr><td class="c">Plataformas empresariales</td><td>ERP corporativo (Odoo) y CRM que integran crédito, cobranza, gestión documental, ventas y posventa en una sola plataforma</td></tr>
+<tr><td class="c"></td><td>Plataforma de servicio por WhatsApp (Hermes), front de call center (Atenea), pasarela de pagos y app móvil para clientes y proveedores</td></tr>
+<tr><td class="c"></td><td>RPA en back-office: capacidad equivalente a 10 FTE liberada</td></tr>
+<tr><td class="c">Datos</td><td>ASISYA Analytics Platform sobre stack open source: Superset, dbt, Airflow, Keycloak y MinIO</td></tr>
+<tr><td class="c"></td><td>DWH en operación con integración continua de nuevas fuentes</td></tr>
+<tr><td class="c"></td><td>Programa de gobierno de datos presentado ante el Comité de Gobierno de Datos</td></tr>
+<tr><td class="c">Producto e IA</td><td>Implementaciones de IA, LLM y RAG en la operación de asistencias</td></tr>
+<tr><td class="c"></td><td>MecaNicoYA: chatbot por WhatsApp y web</td></tr>
+<tr><td class="c"></td><td>PeritoYA: módulo de inspección virtual y rediseño como PWA con modo offline</td></tr>
+</tbody></table></div></div>
+
+<div class="card" id="trayectoria"><header><h2>Trayectoria</h2></header>
+<div class="tw"><table><thead><tr><th>Organización y fechas</th><th>Rol y alcance</th></tr></thead><tbody>
+<tr><td class="c">Grupo Seisa<br><span class="note">Ene 2024 – hoy</span></td><td><b>Director de Transformación Digital y Tecnología.</b> Grupo de Finanzauto (financiación de vehículos) y ASISYA (asistencias vehiculares, hogar y salud 24/7 para aseguradoras). Reporte al CEO; 46 personas en Desarrollo, Infraestructura, Datos/BI, IA y Proyectos.</td></tr>
+<tr><td class="c">Partners Telecom Colombia (WOM)<br><span class="note">Ene 2022 – ene 2024</span></td><td><b>Coordinador de Infraestructura Tecnológica.</b> Infraestructura crítica para más de 7M de usuarios activos: 99,8% de disponibilidad, BCP/DRP rediseñado, auditorías externas y 15% menos en costos de infraestructura.</td></tr>
+<tr><td class="c">Partners Telecom Colombia (WOM)<br><span class="note">Ene 2020 – dic 2021</span></td><td><b>Líder de Operaciones de TI.</b> Rediseño ITIL, runbooks automatizados y migraciones de plataforma sin impacto para usuarios.</td></tr>
+<tr><td class="c">Avantel S.A.S.<br><span class="note">2013 – dic 2019</span></td><td><b>Gerente de Proyectos de TI.</b> 12 proyectos a tiempo, en alcance y presupuesto; PMO liviana adoptada como estándar; integración de facturación, atención al cliente y operaciones.</td></tr>
+</tbody></table></div></div>
+
+<div class="card" id="formacion"><header><h2>Formación y certificaciones</h2></header>
+<div class="tw"><table><thead><tr><th>Año</th><th>Título</th></tr></thead><tbody>
+<tr><td class="c">En curso</td><td>Maestría en Big Data · EUDE Business School</td></tr>
+<tr><td class="c">2023</td><td>MBA · EUDE Business School (España)</td></tr>
+<tr><td class="c">2016</td><td>Especialización en Gerencia de Proyectos · Universidad del Rosario</td></tr>
+<tr><td class="c">2014</td><td>Ingeniería de Telecomunicaciones · Universidad Santo Tomás</td></tr>
+</tbody></table></div>
+<div class="pad chips"><span>ITIL v4 Foundation</span><span>CCSA (Check Point)</span><span>Google Data Analytics</span><span>Español nativo · Inglés B1</span></div></div>
+
+<div class="card" id="contacto"><header><h2>Contacto</h2></header>
+<div class="pad acts"><a class="btn" id="mail" href="#" hidden>Escribirme</a><a class="btn ghost" id="li" href="#" hidden>LinkedIn</a><span class="note" id="loc">Bogotá, Colombia</span></div></div>
+</div></div></div>
+<script>
+{
+const REPO_URL = (() => { const m = location.hostname.match(/^([^.]+)\.github\.io$/), seg = location.pathname.split("/")[1]; return m && seg ? "https://github.com/" + m[1] + "/" + seg : ""; })();
+const LINKEDIN_URL = "https://www.linkedin.com/in/jose-willy-duvan-carrillo";
+const CONTACT_EMAIL = "";
+if (LINKEDIN_URL.startsWith("https://")) { const l = document.getElementById("li"); l.href = LINKEDIN_URL; l.hidden = false; }
+if (CONTACT_EMAIL.includes("@")) { const m = document.getElementById("mail"); m.href = "mailto:" + CONTACT_EMAIL; m.hidden = false; }
+const links=[...document.querySelectorAll(".nav a")];
+const mark=id=>links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id));
+const secs=links.map(a=>document.querySelector(a.getAttribute("href")));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)mark(e.target.id)})},{rootMargin:"-20% 0px -65% 0px"});
+secs.forEach(x=>io.observe(x));links.forEach(a=>a.addEventListener("click",()=>mark(a.getAttribute("href").slice(1))));
+
+if (REPO_URL.startsWith("https://")) { const r = document.getElementById("repo"); r.href = REPO_URL; r.hidden = false; }
+}
+</script>
+</body></html>
